@@ -1,5 +1,6 @@
 Sushi is a GUI framework for the game _World of Warcraft_, designed to be:
-* Versatile and Easily extendable.
+
+* Versatile and easily extendable.
 * Completely object oriented.
 * Similar to Blizzard's frame API.
 
