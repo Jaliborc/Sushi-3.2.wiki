@@ -11,4 +11,4 @@ Basically, Sushi is composed of a collection of frame classes, mostly designed w
 
 _Sushi requires Poncho-1.0 for generating the classes._
 
-## So, how do I use the classes?
+## How to use?
