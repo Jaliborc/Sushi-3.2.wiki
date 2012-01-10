@@ -8,3 +8,5 @@ Sushi is a GUI framework for the game _World of Warcraft_, designed to be:
 Basically, Sushi is composed of a collection of widget classes, mostly designed with configuration menus in mind. Here is the complete list as of January 2012:
 
 > ![A bag is hidden](https://github.com/jaliborc/Sushi-3.0/wiki/Sushi-Graph.png)
+
+## So, how do I use the classes?
