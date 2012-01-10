@@ -9,6 +9,6 @@ Basically, Sushi is composed of a collection of frame classes, mostly designed w
 
 > ![A bag is hidden](https://github.com/jaliborc/Sushi-3.0/wiki/Sushi-Graph.png)
 
-Sushi requires Poncho-1.0 for generating the classes.
+_Sushi requires Poncho-1.0 for generating the classes._
 
 ## So, how do I use the classes?
