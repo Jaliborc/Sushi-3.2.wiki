@@ -49,3 +49,9 @@ Sushi is installed exactly has any other library for World of Warcraft:
 	Poncho-1.0\Poncho-1.0.xml
 	Sushi-3.0\Sushi-3.0.xml
 	
+## Best practices.
+After fully developing your project, it's advised to not include the classes which it does not require. Shall measure will improve loading time and reduce memory usage. For that purpose:
+
+1. In the directory of your add-on, navigate to `Sushi->Classes`.
+2. On that particular folder, you will find a _.lua_ file for each class.
+3. Remove the unnecessary ones.
