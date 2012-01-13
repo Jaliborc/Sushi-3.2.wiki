@@ -1,4 +1,4 @@
-This is an automatically generated list of the public methods available to each Sushi class. Keep in mind that all also have access to the methods of the classes they inherit from.
+This is an automatically generated list of the public methods available to each Sushi class. Keep in mind that all classes also have access to the methods of the classes they inherit from.
 
 ### ButtonBase
 * SetDisabled  _(disabled)_
