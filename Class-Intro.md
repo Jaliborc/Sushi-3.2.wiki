@@ -1,0 +1,1 @@
+This is an automatically generated list of the public methods available for each Sushi class. Keep in mind that all classes also have access to the methods of the ones they inherit from.

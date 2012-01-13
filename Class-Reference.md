@@ -1,0 +1,121 @@
+This is an automatically generated list of the public methods available for each Sushi class. Keep in mind that all classes also have access to the methods of the ones they inherit from.
+
+### ButtonBase
+* SetDisabled  _(disabled)_
+
+### CallHandler
+* SetCall  _(event, method)_
+* GetCall  _(event)_
+* FireCall  _(event, ...)_
+
+### CheckButton
+* SetSmall  _(small)_
+* IsSmall  _()_
+
+### ColorPicker
+* SetColor  _(...)_
+* GetColor  _()_
+* EnableAlpha  _(enable)_
+* HasAlpha  _()_
+
+### Dropdown
+* SetLabel _(label)_
+* GetLabel _()_
+* SetDisabled  _(disabled)_
+* IsDisabled  _()_
+* SetSmall  _(small)_
+* IsSmall  _()_
+* SetValue  _(value)_
+* AddLine  _(value, name, tip)_
+* GetLine  _(value)_
+
+### EditBox
+* SetLabel _(label)_
+* GetLabel _()_
+* SetDisabled _(disabled)_
+* IsDisabled _()_
+* SetSmall _(small)_
+* IsSmall _()_
+
+### GrayButton
+* SetSmall _(small)_
+
+### Group
+* SetChildren  _(...)_
+* AddBreak  _()_
+* SetOrientation  _(orient)_
+* GetOrientation  _()_
+* SetResizing  _(resize)_
+* GetResizing  _()_
+* GetLimit  _()_
+* GetSize _()_
+
+### Header
+* SetText  _(text)_
+* GetText  _()_
+* SetFont  _(font)_
+* GetFont  _()_
+* SetUnderlined  _(enable)_
+* IsUnderlined  _()_
+
+### HelpButton
+
+### IconCheck
+* GetIcon _()_
+
+### MagicGroup
+* SetAddon  _(addon)_
+* GetAddon  _()_
+* SetFooter  _(footer)_
+* SetFooter  _()_
+* SetChildren  _(...)_
+
+### Slider
+* SetValue _(value, update)_
+* GetRoundedValue _(value)_
+* SetValueText _(text)_
+* GetValueText _()_
+* SetRange _(min, max)_
+* SetRangeText _(low, high)_
+* GetRangeText _()_
+* SetStep _(step, minStep)_
+* GetStep _()_
+* SetPattern _(pattern)_
+* GetPattern _()_
+* SetLabel _(label)_
+* GetLabel _()_
+* SetDisabled _(disabled)_
+* IsDisabled _()_
+* SetSmall _(small)_
+* IsSmall _()_
+
+### TabButtons
+* SetText  _(text)_
+* SetSelected  _(selected)_
+* IsSelected _()_
+* SetDisabled  _(disabled)_
+* IsDisabled  _()_
+
+### TabGroup
+* AddTab _(name, text, tip, disabled)_
+* GetTab _(name)_
+* GetSelection _()_
+* SetStyle _(style)_
+* GetStyle _()_
+
+### TextButton
+* SetText  _(text)_
+* SetSmall  _(small)_
+* IsSmall  _()_
+
+### TextureButton
+* SetTexture _(file)_
+* GetTexture _()_
+
+### TextureDropdown
+* SetValue _(value)_
+* GetButtonSize _()_
+
+### TipOwner
+* SetTip  _(h1, p)_
+* GetTip  _()_
