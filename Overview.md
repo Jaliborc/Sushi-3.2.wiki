@@ -8,7 +8,7 @@ Sushi is a GUI framework for the game _World of Warcraft_, designed to be:
 ## What's in the Box?
 Basically, Sushi is composed of a collection of frame classes, designed mostly with configuration menus in mind. Here is the complete list as of January 2012:
 
-![Tasty!](https://github.com/jaliborc/Sushi-3.0/wiki/Sushi-Graph.png)
+> ![Tasty!](https://github.com/jaliborc/Sushi-3.0/wiki/Sushi-Graph.png)
 
 ## How to use?
 For instance, imagine you wish to create a `Dropdown`. After properly including Sushi in your addon _(see below)_, simply call the `SushiDropdown` class:
@@ -41,6 +41,7 @@ Sushi is installed exactly has any other library for World of Warcraft:
 1. Download [Sushi](https://github.com/Jaliborc/Sushi-3.0), [Poncho](https://github.com/Jaliborc/Poncho-1.0) and [LibStub](https://github.com/p3lim/LibStub).
 2. Include the three folders in the directory of your add-on.
 3. Add these three lines to your _.toc_ file, before any other loading line:
+
 .
 	LibStub\LibStub.lua
 	Poncho-1.0\Poncho-1.0.xml
