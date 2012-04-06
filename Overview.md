@@ -43,6 +43,7 @@ Sushi is installed exactly has any other library for World of Warcraft:
 3. Add these three lines to your _.toc_ file, before any other loading line:
 
 .
+
 	LibStub\LibStub.lua
 	Poncho-1.0\Poncho-1.0.xml
 	Sushi-3.0\Sushi-3.0.xml
