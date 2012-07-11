@@ -1,4 +1,4 @@
-HelpButton is a button class which inherits from the [ButtonBase](ButtonBase) class and provides a question mark appearance. It does not expose any extra functionality.
+HelpButton is a class which inherits from [ButtonBase](ButtonBase) and provides buttons with a question mark appearance. It does not expose any extra functionality.
 
 ### Example
     myButton = SushiHelpButton()
