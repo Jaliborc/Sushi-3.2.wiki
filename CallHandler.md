@@ -4,8 +4,8 @@ CallHandler is an abstract class which exposes methods for registering and firin
 |Name|Description|
 |:--|:--|
 | SetCall (event, handler)|Sets the widget's handler function for the event.|
-| GetCall(event)|Returns the widget's handler function for the event.|
-| FireCall(event, ...)|Calls the widget's handler function for the event with the given arguments. Should only be called by the class implementation (private method).|
+| GetCall (event)|Returns the widget's handler function for the event.|
+| FireCall (event, ...)|Calls the widget's handler function for the event with the given arguments. Should only be called by the class implementation (private method).|
 
 ### Example
     # Example

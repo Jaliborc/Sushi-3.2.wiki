@@ -3,17 +3,17 @@ CheckButton is a simple class which inherits from the [ButtonBase](ButtonBase) c
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetLabel(label)|Alias for SetText.|
-| GetLabel()|Alias for GetText.|
-| SetSmall(small)|If true, the widget's label will be displayed with a smaller font than normal.|
-| IsSmall()|Returns whether the label is set to be displayed with a smaller font.|
-| SetValue(checked)|Alias for SetChecked.|
-| GetValue()|Alias for GetChecked.|
+| SetLabel (label)|Alias for SetText.|
+| GetLabel ()|Alias for GetText.|
+| SetSmall (small)|If true, the widget's label will be displayed with a smaller font than normal.|
+| IsSmall ()|Returns whether the label is set to be displayed with a smaller font.|
+| SetValue (checked)|Alias for SetChecked.|
+| GetValue ()|Alias for GetChecked.|
 
 ### Calls
 |Name|Description|
 |:--|:--|
-| OnClick(checked), OnInput(checked)|Fired on click. Passes whether the widget is checked.|
+| OnClick (checked), OnInput (checked)|Fired on click. Passes whether the widget is checked.|
 | OnUpdate|Fired on click, after the other calls.|
 
 ### Example
