@@ -1,1 +1,0 @@
-This is an automatically generated list of the public methods available to each Sushi class. Keep in mind that all classes inherit the methods from its frame type and parent classes, unless overwritten.
