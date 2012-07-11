@@ -37,11 +37,15 @@ This is an automatically generated list of the public methods available to each 
 * SetSmall _(small)_
 * IsSmall _()_
 
+### GlowBox
+* SetText  _(text)_
+* GetText  _()_
+
 ### GrayButton
 * SetSmall _(small)_
 
 ### Group
-* SetChildren  _(call)_
+* SetChildren  _(method)_
 * AddBreak  _()_
 * SetOrientation  _(orient)_
 * GetOrientation  _()_
