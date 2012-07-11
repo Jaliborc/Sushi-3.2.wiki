@@ -7,7 +7,6 @@ TipOwner is an abstract class which exposes methods for providing mouse-over wid
 | GetTip ()|Returns the tooltip's header and body.|
 
 ### Example
-    # Example
     someWidget:SetTip("Hello World!", "This is an hello world.")
     // On mouse-over, displays a tooltip with both header and body text
     

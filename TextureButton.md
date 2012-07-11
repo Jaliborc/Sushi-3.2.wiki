@@ -15,7 +15,6 @@ This class uses the same structure for backdrop tables as in the [standard defin
 | edgeColor|Optional table with 4 values representing the RGBA code for the color and alpha of the border. All values from 0 to 1.|
 
 ### Example
-    # Example
     myButton = SushiIconCheck()
     myButton:SetIcon('Interface/Addons/MyAddon/NorrisPic.tga')
     myButton:SetLabel('Chuck Norris')

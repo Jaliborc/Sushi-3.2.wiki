@@ -8,7 +8,6 @@ CallHandler is an abstract class which exposes methods for registering and firin
 | FireCall (event, ...)|Calls the widget's handler function for the event with the given arguments. Should only be called by the class implementation (private method).|
 
 ### Example
-    # Example
     someWidget:SetCall("OnTextChanged", function(self, text)
     	print("Text changed to:", text)
     end)

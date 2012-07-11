@@ -11,7 +11,6 @@ ButtonBase is an abstract class which provides methods and calls (events) useful
 | OnClick, OnInput, OnUpdate|Fired when the widget is clicked.|
 
 ### Example
-    # Example
     someWidget:SetDisabled(true)
     // same as someWidget:Disable()
     

@@ -17,7 +17,6 @@ ColorPicker is a button class which inherits from [CheckButton](CheckButton) and
 | OnUpdate|Fired when a new color or alpha is selected by the user, after the other calls have been made.|
 
 ### Example
-    # Example
     myPicker = SushiColorPicker()
     myPicker:SetLabel('Lipstick Color')
     myPicker:EnableAlpha(false)

@@ -7,7 +7,6 @@ IconCheck is a class which inherits from [CheckButton](CheckButton) and provides
 | GetIcon ()|Returns the current texture file being displayed by the widget.|
 
 ### Example
-    # Example
     myButton = SushiIconCheck()
     myButton:SetIcon('Interface/Addons/MyAddon/NorrisPic.tga')
     myButton:SetLabel('Chuck Norris')

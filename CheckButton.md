@@ -17,7 +17,6 @@ CheckButton is a checkbutton class which inherits from the [ButtonBase](ButtonBa
 | OnUpdate|Fired on click, after the other calls.|
 
 ### Example
-    # Example
     myButton = SushiCheckButton()
     myButton:SetLabel('Salmon')
     myButton:SetSmall(true)

@@ -9,7 +9,6 @@ TextButton is a button class which inherits from the [ButtonBase](ButtonBase) cl
 | IsSmall ()|Returns whether the label is set to be displayed with a smaller font.|
 
 ### Example
-    # Example
     myButton = SushiTextButton()
     myButton:SetLabel('Bacon')
     myButton:SetSmall(true)
