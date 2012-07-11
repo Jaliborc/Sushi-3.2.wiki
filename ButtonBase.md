@@ -8,7 +8,7 @@ ButtonBase is an abstract class which provides methods and calls (events) useful
 ### Calls
 |Name|Description|
 |:--|:--|
-| OnClick, OnInput, OnUpdate|Fired (on click)[http://wowprogramming.com/docs/scripts/OnClick].|
+| OnClick, OnInput, OnUpdate|Fired when the widget is clicked.|
 
 ### Example
     # Example

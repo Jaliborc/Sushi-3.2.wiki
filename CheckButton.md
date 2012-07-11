@@ -13,8 +13,8 @@ CheckButton is a simple class which inherits from the [ButtonBase](ButtonBase) c
 ### Calls
 |Name|Description|
 |:--|:--|
-| OnClick(checked), OnInput(checked)|Fired (on click)[http://wowprogramming.com/docs/scripts/OnClick]. Passes whether the widget is checked.|
-| OnUpdate|Fired (on click)[http://wowprogramming.com/docs/scripts/OnClick].|
+| OnClick(checked), OnInput(checked)|Fired on click. Passes whether the widget is checked.|
+| OnUpdate|Fired on click, after the other calls.|
 
 ### Example
     # Example
