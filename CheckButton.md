@@ -1,4 +1,4 @@
-CheckButton is a simple class which inherits from the [ButtonBase](ButtonBase) class and _InterfaceOptionsCheckButtonTemplate_ standard template.
+CheckButton is a checkbutton class which inherits from the [ButtonBase](ButtonBase) class and _InterfaceOptionsCheckButtonTemplate_ standard template.
 
 ### Methods
 |Name|Description|
@@ -22,7 +22,7 @@ CheckButton is a simple class which inherits from the [ButtonBase](ButtonBase) c
     myButton:SetLabel('Salmon')
     myButton:SetSmall(true)
     
-    myButton:SetCall('OnClick, function(myButton, checked)
+    myButton:SetCall('OnClick', function(myButton, checked)
     	if checked then
     		print("You can have small salmon.")
     	else

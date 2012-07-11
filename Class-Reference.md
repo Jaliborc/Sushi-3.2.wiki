@@ -64,7 +64,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetUnderlined  _(enable)_
 * IsUnderlined  _()_
 
-### HelpButton
+### [HelpButton](HelpButton)
 
 ### IconCheck
 * GetIcon _()_
@@ -109,7 +109,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetStyle _(style)_
 * GetStyle _()_
 
-### TextButton
+### [TextButton](TextButton)
 * SetText  _(text)_
 * SetSmall  _(small)_
 * IsSmall  _()_
@@ -122,6 +122,6 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetValue _(value)_
 * GetButtonSize _()_
 
-### TipOwner
+### [TipOwner](TipOwner)
 * SetTip  _(h1, p)_
 * GetTip  _()_
