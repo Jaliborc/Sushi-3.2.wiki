@@ -14,7 +14,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetSmall  _(small)_
 * IsSmall  _()_
 
-### ColorPicker
+### [ColorPicker](ColorPicker)
 * SetColor  _(...)_
 * GetColor  _()_
 * EnableAlpha  _(enable)_
@@ -43,7 +43,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetText  _(text)_
 * GetText  _()_
 
-### GrayButton
+### [GrayButton](GrayButton)
 * SetSmall _(small)_
 
 ### Group
@@ -66,7 +66,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 
 ### [HelpButton](HelpButton)
 
-### IconCheck
+### [IconCheck](IconCheck)
 * GetIcon _()_
 
 ### MagicGroup
@@ -114,7 +114,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetSmall  _(small)_
 * IsSmall  _()_
 
-### TextureButton
+### [TextureButton](TextureButton)
 * SetTexture _(file)_
 * GetTexture _()_
 
