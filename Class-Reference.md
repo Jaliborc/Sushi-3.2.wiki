@@ -1,4 +1,6 @@
-This is an automatically generated list of the public methods available to each Sushi class. Keep in mind that all classes inherit the methods from its frame type and parent classes, unless overwritten.
+This is an automatically generated list of most public methods available to each Sushi class. Keep in mind that all classes also inherit the methods from their frame types and parent classes, unless overwritten.
+
+Hand written documentation is available for some classes _(work in progress)_.
 
 ### [ButtonBase](ButtonBase)
 * SetDisabled  _(disabled)_
