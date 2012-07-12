@@ -20,7 +20,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * EnableAlpha  _(enable)_
 * HasAlpha  _()_
 
-### Dropdown
+### [Dropdown](Dropdown)
 * SetLabel _(label)_
 * GetLabel _()_
 * SetDisabled  _(disabled)_
