@@ -3,8 +3,8 @@ TextButton is a button class which inherits from the [ButtonBase](ButtonBase) cl
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetLabel (label)|Alias for SetText.|
-| GetLabel ()|Alias for GetText.|
+| SetLabel (label)|Alias for "SetText".|
+| GetLabel ()|Alias for "GetText".|
 | SetSmall (small)|If true, the widget's label will be displayed with a smaller font than normal.|
 | IsSmall ()|Returns whether the label is set to be displayed with a smaller font.|
 

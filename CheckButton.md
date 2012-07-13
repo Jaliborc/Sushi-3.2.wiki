@@ -5,7 +5,7 @@ CheckButton is a checkbutton class which inherits from the [ButtonBase](ButtonBa
 |:--|:--|
 | SetLabel (label)|Alias for "SetText".|
 | GetLabel ()|Alias for "GetText".|
-| SetSmall (small)|If set to true, the widget's label will be displayed with a smaller font than normal|
+| SetSmall (small)|If set to true, the widget's label will be displayed with a smaller font than normal.|
 | IsSmall ()|Returns whether the label is being displayed with a smaller font.|
 | SetValue (checked)|Alias for "SetChecked".|
 | GetValue ()|Alias for "GetChecked".|

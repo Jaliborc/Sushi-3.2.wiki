@@ -3,17 +3,17 @@ ColorPicker is a button class which inherits from [CheckButton](CheckButton) and
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetColor (r,g,b, [a])|Sets the selected color in the picker using RGB code. If alpha is enabled, a RGBA code should be provided instead. All values ranges from 0 to 1|
+| SetColor (r,g,b,[a])|Sets the selected color in the picker using RGB code. If alpha is enabled, a RGBA code should be provided instead. All values ranges from 0 to 1|
 | GetColor ()|Returns the selected color and alpha in the picker as explained in "SetColor".|
-| EnableAlpha (enable)|If true, the picker will allow the user to select an extra alpha value, in addition to the color. Defaults to false.|
+| EnableAlpha (enable)|If true, the picker will allow the user to select an extra alpha value, in addition to the color. Disabled by default.|
 | HasAlpha ()|Returns true if alpha is enabled.|
-| SetValue (r,g,b, [a])|Alias for "SetColor".|
+| SetValue (r,g,b,[a])|Alias for "SetColor".|
 | GetValue ()|Alias for "GetColor".|
 
 ### Calls
 |Name|Description|
 |:--|:--|
-| OnColorChanged (r,g,b, [a]), OnInput (r,g,b, [a])|Fired when a new color or alpha is selected by the user. Passes the same values as explained in "SetColor".|
+| OnColorChanged (r,g,b,[a]), OnInput (r,g,b,[a])|Fired when a new color or alpha is selected by the user. Passes the same values as explained in "SetColor".|
 | OnUpdate|Fired when a new color or alpha is selected by the user, after the other calls have been made.|
 
 ### Example

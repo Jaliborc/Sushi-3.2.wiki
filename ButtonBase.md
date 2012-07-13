@@ -3,7 +3,7 @@ ButtonBase is an abstract class which provides methods and calls (events) useful
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetDisabled (disabled)|Sets whether the frame is disabled.|
+| SetDisabled (disabled)|Sets whether the widget should ignore user interaction.|
 
 ### Calls
 |Name|Description|

@@ -3,8 +3,8 @@ TipOwner is an abstract class which exposes methods for providing mouse-over wid
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetTip (h1, p)|Sets the header and body of the tooltip. Both arguments are optional and, if simultaneously set to false or nil, no tooltip will be shown. |
-| GetTip ()|Returns the tooltip's header and body.|
+| SetTip(h1, p)|Sets the header and body of the tooltip. Both arguments are optional and, if simultaneously set to false or nil, no tooltip will be shown. |
+| GetTip()|Returns the tooltip's header and body.|
 
 ### Example
     someWidget:SetTip("Hello World!", "This is an hello world.")
