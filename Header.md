@@ -7,7 +7,7 @@ Header is a frame class which inherits from [CallHandler](CallHandler) and provi
 | GetText ()|Returns the text currently being displayed by the widget.|
 | SetLabel(label)|Alias for "SetText".|
 | GetLabel()|Alias for "GetText".|
-| SetFont(fonts)|Sets the font object to be used to render the text. "GameFontNormal" by default.|
+| SetFont(font)|Sets the font object to be used to render the text. "GameFontNormal" by default.|
 | GetFont()|Returns the font object currently being used to render the text.|
 | SetUnderlined(enable)|Sets whether a white line should appear bellow the text.|
 | IsUnderlined()|Returns whether a white line is being displayed bellow the text.|
