@@ -31,7 +31,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * AddLine  _(value, name, tip)_
 * GetLine  _(value)_
 
-### EditBox
+### [EditBox](EditBox)
 * SetLabel _(label)_
 * GetLabel _()_
 * SetDisabled _(disabled)_
@@ -39,7 +39,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetSmall _(small)_
 * IsSmall _()_
 
-### GlowBox
+### [GlowBox](GlowBox)
 * SetText  _(text)_
 * GetText  _()_
 
@@ -56,7 +56,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * GetLimit  _()_
 * GetSize _()_
 
-### Header
+### [Header](Header)
 * SetText  _(text)_
 * GetText  _()_
 * SetFont  _(font)_

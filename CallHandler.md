@@ -1,5 +1,7 @@
 CallHandler is an abstract class which exposes methods for registering and firing custom widget events. Works much alike the native [SetScript](http://wowprogramming.com/docs/widgets/Frame/SetScript) and [GetScript](http://wowprogramming.com/docs/widgets/ScriptObject/GetScript) methods.
 
+CallHandler is also the core class of Sushi, providing initialization functionality to all other classes under the hood.
+
 ### Methods
 |Name|Description|
 |:--|:--|

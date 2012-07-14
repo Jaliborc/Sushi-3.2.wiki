@@ -1,4 +1,4 @@
-ButtonBase is an abstract class which provides methods and calls (events) useful for most button and checkbutton Sushi classes. Inherits from [TipOwner](TipOwner).
+ButtonBase is an abstract class which provides methods and calls (events) useful for most _button_ and _checkbutton_ Sushi classes. Inherits from [TipOwner](TipOwner).
 
 ### Methods
 |Name|Description|
