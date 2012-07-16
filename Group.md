@@ -17,7 +17,7 @@ Group is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inh
 |Name|Description|
 |:--|:--|
 | OnUpdate|Fired whenever one of the group's children fires "OnUpdate", before re-initializing the content.|
-| OnInput|Fired whenever one of the group's children fires "OnInput".|
+| OnInput|Fired whenever one of the group's children fires "OnInput", unless an "OnInput" handler is set for the child.|
 
 ### Example
     myGroup = SusgiGroup()
