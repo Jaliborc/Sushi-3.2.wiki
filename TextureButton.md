@@ -1,4 +1,4 @@
-TextureButton is a class which inherits from [ButtonBase](ButtonBase) and provides buttons with [texture](http://www.wowpedia.org/API_Texture_SetTexture) or [backdrop](http://www.wowpedia.org/Backdrop) backgrounds.
+TextureButton is a [button](http://wowprogramming.com/docs/widgets/Button) class which inherits from [ButtonBase](ButtonBase) and provides buttons with [texture](http://www.wowpedia.org/API_Texture_SetTexture) or [backdrop](http://www.wowpedia.org/Backdrop) backgrounds.
 
 ### Methods
 |Name|Description|

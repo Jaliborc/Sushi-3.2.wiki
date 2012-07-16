@@ -1,4 +1,4 @@
-HelpButton is a class which inherits from [ButtonBase](ButtonBase) and provides buttons with a question mark appearance. It does not expose any extra functionality.
+HelpButton is a [button](http://wowprogramming.com/docs/widgets/Button) class which inherits from [ButtonBase](ButtonBase) and provides buttons with a question mark appearance. It does not expose any extra functionality.
 
 ### Example
     myButton = SushiHelpButton()

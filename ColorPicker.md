@@ -1,4 +1,4 @@
-ColorPicker is a button class which inherits from [CheckButton](CheckButton) and exposes an interface for selecting color and alpha values.
+ColorPicker is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) class which inherits from [CheckButton](CheckButton) and exposes an interface for selecting color and alpha values.
 
 ### Methods
 |Name|Description|

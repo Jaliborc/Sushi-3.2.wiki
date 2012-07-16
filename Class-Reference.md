@@ -46,7 +46,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 ### [GrayButton](GrayButton)
 * SetSmall _(small)_
 
-### Group
+### [Group](Group)
 * SetChildren  _(method)_
 * AddBreak  _()_
 * SetOrientation  _(orient)_

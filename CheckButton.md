@@ -1,4 +1,4 @@
-CheckButton is a checkbutton class which inherits from the [ButtonBase](ButtonBase) class and _InterfaceOptionsCheckButtonTemplate_ standard template.
+CheckButton is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) class which inherits from the [ButtonBase](ButtonBase) class and _InterfaceOptionsCheckButtonTemplate_ standard template.
 
 ### Methods
 |Name|Description|

@@ -1,4 +1,4 @@
-IconCheck is a class which inherits from [CheckButton](CheckButton) and provides checkbuttons with illustrative icons.
+IconCheck is a class which inherits from [CheckButton](CheckButton) and provides [checkbuttons](http://wowprogramming.com/docs/widgets/CheckButton) with illustrative icons.
 
 ### Methods
 |Name|Description|
