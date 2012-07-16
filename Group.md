@@ -6,10 +6,7 @@ Group is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inh
 | SetChildren(method), SetContent(method)|Sets the group's handler function for generating content.|
 | UpdateChildren(), Update()|Forces the group's content to re-build.|
 | CreateChild(name), Create(name)|Creates a new Sushi widget for the given class name and a binds it to the group's content and layout. Should be called only by the group's generation handler (see "SetChildren").|
-| CreateBreak(), AddBreak(), LineBreak()|Adds a break to the group's layout. Should be called only by the group's |
-
-|Name|Description|
-|:--|:--|
+| CreateBreak(), AddBreak(), LineBreak()|Adds a break to the group's layout. Should be called only by the group's generation handler (see "SetChildren").|
 | BindChild(child), AppendChild(child), AddChild(child), Bind(child), Add(child), Append(child)|Adds the given frame to the group's layout. Should be called only by the group's generation handler (see "SetChildren").|
 | SetOrientation(orient)|Sets the orientation of the group's layout. Possible values are "VERTICAL" and "HORIZONTAL". Vertical by default.|
 | GetOrientation()|Returns the orientation for the group's layout.|
