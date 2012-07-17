@@ -3,5 +3,6 @@ TabButtonBase is an abstract class which exposes functionality useful to most Ta
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetSelected(selected)|Sets whether the button is in the selected state.|
+| SetSelected(selected), SetValue(selected)|Sets whether the button is in the selected state.|
+| IsSelected(), GetValue()|Returns whether the button is in the selected state.|
 
