@@ -1,4 +1,4 @@
-TextButton is a [button](http://wowprogramming.com/docs/widgets/Button) class which inherits from the [ButtonBase](ButtonBase) class and _UIPanelButtonTemplate2_ standard template.
+TextButton is a [button](http://wowprogramming.com/docs/widgets/Button) class which inherits from [ButtonBase](ButtonBase) and _UIPanelButtonTemplate2_.
 
 ### Methods
 |Name|Description|

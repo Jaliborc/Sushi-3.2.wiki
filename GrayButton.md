@@ -1,4 +1,4 @@
-GrayButton is a button class which inherits from [TextButton](TextButton) and provides buttons with constant gray backgrounds, even when not disabled. It does not expose any extra functionality.
+GrayButton is a [button](http://wowprogramming.com/docs/widgets/Button/) class which inherits from [TextButton](TextButton) and provides buttons with constant gray backgrounds, even when not disabled. It does not expose any extra functionality.
 
 ### Example
     myButton = SushiGrayButton()

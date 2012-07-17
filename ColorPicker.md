@@ -1,14 +1,12 @@
-ColorPicker is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) class which inherits from [CheckButton](CheckButton) and exposes an interface for selecting color and alpha values.
+ColorPicker is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) class which inherits from [CheckButton](CheckButton) and provides an interface for selecting color and alpha values.
 
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetColor (r,g,b,[a])|Sets the selected color in the picker using RGB code. If alpha is enabled, a RGBA code should be provided instead. All values ranges from 0 to 1|
-| GetColor ()|Returns the selected color and alpha in the picker as explained in "SetColor".|
-| EnableAlpha (enable)|If true, the picker will allow the user to select an extra alpha value, in addition to the color. Disabled by default.|
+| SetColor(r,g,b,[a]), SetValue(r,g,b,[a])|Sets the selected color in the picker using RGB code. If alpha is enabled, a RGBA code should be provided instead. All values ranges from 0 to 1|
+| GetColor(), GetValue()|Returns the selected color and alpha in the picker as explained in "SetColor".|
+| EnableAlpha(enable)|If true, the picker will allow the user to select an extra alpha value, in addition to the color. Disabled by default.|
 | HasAlpha ()|Returns true if alpha is enabled.|
-| SetValue (r,g,b,[a])|Alias for "SetColor".|
-| GetValue ()|Alias for "GetColor".|
 
 ### Calls
 |Name|Description|

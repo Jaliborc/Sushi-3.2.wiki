@@ -1,10 +1,10 @@
-Dropdown is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inherits from the [TipOwner](TipOwner) class and _UIDropDownMenuTemplate_.
+Dropdown is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inherits from [TipOwner](TipOwner) and _UIDropDownMenuTemplate_.
 
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetLabel(label)|Sets the text to be displayed at the top of the widget.|
-| GetLabel()|Returns the text displayed at the top of the widget.|
+| SetLabel(label), SetText(label)|Sets the text to be displayed at the top of the widget.|
+| GetLabel(), GetText()|Returns the text displayed at the top of the widget.|
 | SetDisabled(disabled)|If set to true, the widget will ignore user interaction and update it's appearance accordingly.|
 | IsDisabled()|Returns true if the widget is set to ignore user interaction.|
 | SetSmall(small)|If set to true, the widget's label will be displayed with a smaller font than normal.|
@@ -12,6 +12,9 @@ Dropdown is a [frame](http://wowprogramming.com/docs/widgets/frame) class which 
 | SetValue(value)|Sets which line is selected in the dropdown, identified by "value".|
 | AddLine(value [,name] [,tip])|Adds a new line to the dropdown, identified by "value". If a line with the same value already exists, replaces it. If "name" is not provided, "value" will be used as the display text. If "tip" is set, a mouse-hover tooltip will be provided for the tab.|
 | GetLine(value)|Returns the display name and tooltip text for the given line, identified by "value".|
+| NumLines()|Returns the number of lines added to the dropdown.|
+| IterateLines()|Iterates all the dropdown's lines.|
+| ClearLines()|Wipes all the dropdown's lines.|
 
 ### Calls
 |Name|Description|

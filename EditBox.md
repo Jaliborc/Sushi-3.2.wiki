@@ -1,4 +1,4 @@
-EditBox is a class which inherits from [TipOwner](TipOwner) and _InputBoxTemplate_.
+EditBox is an [editbox](http://wowprogramming.com/docs/widgets/EditBox) class which inherits from [TipOwner](TipOwner) and _InputBoxTemplate_.
 
 ### Methods
 |Name|Description|

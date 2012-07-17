@@ -1,4 +1,4 @@
-TabButtonBase is an abstract class which exposes functionality useful to most TabButton classes. Inherits from [TextButton](TextButton).
+TabButtonBase is an abstract class which exposes functionality useful to most tab button classes. Inherits from [TextButton](TextButton).
 
 ### Methods
 |Name|Description|

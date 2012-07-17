@@ -1,4 +1,4 @@
-TabGroup is a [frame](http://wowprogramming.com/docs/widgets/frame) class which automatically arranges tab buttons. Inherits from [Group](Group).
+TabGroup is a [frame](http://wowprogramming.com/docs/widgets/frame) class which automatically arranges tab buttons. Inherits from [Group](Group) and uses other Sushi classes for instantiating tab buttons.
 
 ### Methods
 |Name|Description|
@@ -8,8 +8,8 @@ TabGroup is a [frame](http://wowprogramming.com/docs/widgets/frame) class which 
 | ClearTabs()|Wipes all the tabs.|
 | SetSelection(value), SetValue(value)|Sets which tab should be displayed in the selected state, identified by "value".|
 | GetSelection(), GetValue()|Returns the "value" of which tab is displayed in the selected state.|
-| SetStyle(style)|Sets the tab button class to be used by the group (should expose the same functionality as TabButtonBase).|
-| GetStyle()|Returns the tab button class used by the group. SushiPanelTab by default.|
+| SetStyle(style)|Sets the tab button class to be used by the group (should expose the same functionality as TabButtonBase). Currently accepted values: "Tooltip", "Panel" and "Dialog".|
+| GetStyle()|Returns the tab button class used by the group. "Panel" by default.|
 
 ### Calls
 |Name|Description|

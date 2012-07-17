@@ -1,10 +1,10 @@
-GlowBox is a frame class which inherits from [CallHandler](CallHandler) and provides popup boxes as commonly found in in-game tutorials.
+GlowBox is a [frame](http://wowprogramming.com/docs/widgets/Frame/) class which inherits from [CallHandler](CallHandler) and provides popup boxes as commonly found in in-game tutorials.
 
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetText (text)|Sets the text to be displayed on the box.|
-| GetText ()|Returns the text currently being displayed by the box.|
+| SetText(text)|Sets the text to be displayed on the box.|
+| GetText()|Returns the text currently being displayed by the box.|
 
 ### Calls
 |Name|Description|
