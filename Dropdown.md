@@ -1,4 +1,4 @@
-Dropdown is a frame class which inherits from the [TipOwner](TipOwner) class and _UIDropDownMenuTemplate_.
+Dropdown is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inherits from the [TipOwner](TipOwner) class and _UIDropDownMenuTemplate_.
 
 ### Methods
 |Name|Description|
@@ -10,7 +10,7 @@ Dropdown is a frame class which inherits from the [TipOwner](TipOwner) class and
 | SetSmall(small)|If set to true, the widget's label will be displayed with a smaller font than normal.|
 | IsSmall()|Returns whether the label is being displayed with a smaller font.|
 | SetValue(value)|Sets which line is selected in the dropdown, identified by "value".|
-| AddLine(value [,name] [,tip])|Adds a new line to the dropdown, identified by "value". If a line with the same value already exists, replaces it. If "name" is not provided, "value" will be used as the display text. If "tip" is set, a mouse-hover tooltip associated with the line will be provided.|
+| AddLine(value [,name] [,tip])|Adds a new line to the dropdown, identified by "value". If a line with the same value already exists, replaces it. If "name" is not provided, "value" will be used as the display text. If "tip" is set, a mouse-hover tooltip will be provided for the tab.|
 | GetLine(value)|Returns the display name and tooltip text for the given line, identified by "value".|
 
 ### Calls

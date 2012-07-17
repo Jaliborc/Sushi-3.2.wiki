@@ -95,14 +95,14 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetSmall _(small)_
 * IsSmall _()_
 
-### TabButtons
+### [TabButtons](TabButtons)
 * SetText  _(text)_
 * SetSelected  _(selected)_
 * IsSelected _()_
 * SetDisabled  _(disabled)_
 * IsDisabled  _()_
 
-### TabGroup
+### [TabGroup](TabGroup)
 * AddTab _(name, text, tip, disabled)_
 * GetTab _(name)_
 * GetSelection _()_
@@ -118,7 +118,7 @@ Hand written documentation is available for some classes _(work in progress)_.
 * SetTexture _(file)_
 * GetTexture _()_
 
-### TextureDropdown
+### [TextureDropdown](TextureDropdown)
 * SetValue _(value)_
 * GetButtonSize _()_
 

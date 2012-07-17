@@ -22,7 +22,7 @@ Group is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inh
 ### Example
     myGroup = SusgiGroup()
     myGroup:SetContent(function()
-    	myPicker = myGroup:Create('ColorPicker')
+    	myPicker = myGroup:Create('ColorPicker') -- creates a SushiColorPicker
     	myPicker:SetLabel('Fish Color')
     	myPicker:SetValue(.8, 1, .8)
     	
