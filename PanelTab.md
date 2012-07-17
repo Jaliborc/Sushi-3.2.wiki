@@ -1,0 +1,1 @@
+PanelTab is a button class which provides a tab button with a panel border and background, as found in most panels. Inherits from [TabButtonBase](TabButtonBase) and _TabButtonTemplate_.

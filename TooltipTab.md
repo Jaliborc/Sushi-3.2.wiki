@@ -1,0 +1,1 @@
+TooltipTab is a button class which provides a tab button with a tooltip border and background, as found in the interface options. Inherits from [TabButtonBase](TabButtonBase) and _OptionsFrameTabButtonTemplate_.
