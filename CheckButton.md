@@ -1,6 +1,6 @@
 CheckButton is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) class which inherits from the [ButtonBase](ButtonBase) class and _InterfaceOptionsCheckButtonTemplate_ standard template.
 
-> ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/CheckButton.png)
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/CheckButton.png)
 
 ### Methods
 |Name|Description|
