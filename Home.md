@@ -16,7 +16,7 @@ They become good at just one thing: building configuration menus. Commonly, impr
 ## What's in the Box?
 Basically, Sushi is composed of a collection of frame classes. Here is the complete list as of January 2012:
 
-> ![Tasty](https://github.com/jaliborc/Sushi-3.0/wiki/Sushi-Graph.png)
+> ![Tasty](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Sushi-Graph.png)
 
 ## How to Use
 For instance, imagine you wish to create a Dropdown. After properly including Sushi in your addon _(see below)_, simply call the `SushiDropdown` class:
