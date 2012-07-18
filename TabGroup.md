@@ -18,8 +18,8 @@ TabGroup is a [frame](http://wowprogramming.com/docs/widgets/frame) class which 
 | OnInput|Fired whenever one of the group's children fires "OnInput", unless an "OnInput" handler is set for the child.|
 
 ### Example
-    myDrop = SushiTabGroup()
-    myDrop:SetStyle('Tooltip') -- use SushiTooltipTab
-    myDrop:AddLine(1, 'Banana')
-    myDrop:AddLine('Strawberry')
-    myDrop:AddLine(2, 'Apple', 'Apples are disabled.', true)
+    myGroup = SushiTabGroup()
+    myGroup:SetStyle('Tooltip') -- use SushiTooltipTab
+    myGroup:AddTab(1, 'Banana')
+    myGroup:AddTab('Strawberry')
+    myGroup:AddTab(2, 'Apple', 'Apples are disabled.', true)

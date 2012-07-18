@@ -20,13 +20,13 @@ Group is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inh
 | OnInput|Fired whenever one of the group's children fires "OnInput", unless an "OnInput" handler is set for the child.|
 
 ### Example
-    myGroup = SusgiGroup()
+    myGroup = SushiGroup()
     myGroup:SetContent(function()
     	myPicker = myGroup:Create('ColorPicker') -- creates a SushiColorPicker
     	myPicker:SetLabel('Fish Color')
     	myPicker:SetValue(.8, 1, .8)
     	
-    	myCheck = myGroup:CreateCheck('CheckButton')
+    	myCheck = myGroup:Create('CheckButton')
     	myCheck:SetLabel('Accept Frozen Fish')
     	myCheck:SetValue(true)
     	
@@ -36,7 +36,7 @@ Group is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inh
     	myPicker:SetLabel('Meat Color')
     	myPicker:SetValue(1, .8, .8)
     	
-    	myCheck = myGroup:CreateCheck('CheckButton')
+    	myCheck = myGroup:Create('CheckButton')
     	myCheck:SetLabel('Accept Frozen Meat')
     	myCheck:SetValue(false)
     end)

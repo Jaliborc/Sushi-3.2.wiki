@@ -14,7 +14,7 @@ GlowBox is a [frame](http://wowprogramming.com/docs/widgets/Frame/) class which 
 ### Example
     myBox = SushiGlowBox()
     myBox:SetText('This is the minimap. It shows the environment around your character.')
-    myBox:SetPoint('TOP', Minimap, 'BOTTOM')
+    myBox:SetPoint('BOTTOM', Minimap, 'TOP')
     
     myBox:SetCall('OnClose', function(myBox)
     	print('I guess you know what the minimap is.')

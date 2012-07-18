@@ -2,7 +2,7 @@ GrayButton is a [button](http://wowprogramming.com/docs/widgets/Button/) class w
 
 ### Example
     myButton = SushiGrayButton()
-    myButton:SetPoint('TopRight')
+    myButton:SetTip('Reset', 'Click to reset.')
     myButton:SetText('Reset')
     
     myButton:SetCall('OnClick', function(myButton)
