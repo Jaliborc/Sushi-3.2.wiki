@@ -1,5 +1,7 @@
 Slider is a [slider](http://wowprogramming.com/docs/widgets/slider) class which inherits from [TipOwner](TipOwner) and _OptionsSliderTemplate_.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Slider.png)
+
 ### Methods
 |Name|Description|
 |:--|:--|

@@ -1,5 +1,9 @@
 TabGroup is a [frame](http://wowprogramming.com/docs/widgets/frame) class which automatically arranges tab buttons. Inherits from [Group](Group) and uses other Sushi classes for instantiating tab buttons.
 
+![Dialog Tabs](https://github.com/jaliborc/Sushi-3.0/wiki/Images/DialogTabs.png)
+![Panel Tabs](https://github.com/jaliborc/Sushi-3.0/wiki/Images/PanelTabs.png)
+![Tooltip Tabs](https://github.com/jaliborc/Sushi-3.0/wiki/Images/TooltipTabs.png)
+
 ### Methods
 |Name|Description|
 |:--|:--|

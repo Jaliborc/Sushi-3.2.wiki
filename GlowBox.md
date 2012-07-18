@@ -1,5 +1,7 @@
 GlowBox is a [frame](http://wowprogramming.com/docs/widgets/Frame/) class which inherits from [CallHandler](CallHandler) and provides popup boxes as commonly found in in-game tutorials.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/GlowBox.jpg)
+
 ### Methods
 |Name|Description|
 |:--|:--|

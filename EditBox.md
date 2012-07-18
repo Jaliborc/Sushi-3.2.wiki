@@ -1,5 +1,7 @@
 EditBox is an [editbox](http://wowprogramming.com/docs/widgets/EditBox) class which inherits from [TipOwner](TipOwner) and _InputBoxTemplate_.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/EditBox.png)
+
 ### Methods
 |Name|Description|
 |:--|:--|

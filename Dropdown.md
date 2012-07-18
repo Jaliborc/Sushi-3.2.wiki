@@ -1,5 +1,7 @@
 Dropdown is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inherits from [TipOwner](TipOwner) and _UIDropDownMenuTemplate_.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Dropdown.png)
+
 ### Methods
 |Name|Description|
 |:--|:--|

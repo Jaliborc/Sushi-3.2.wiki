@@ -1,5 +1,7 @@
 Header is a frame class which inherits from [CallHandler](CallHandler) and provides widgets that only display text.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Header.png)
+
 ### Methods
 |Name|Description|
 |:--|:--|

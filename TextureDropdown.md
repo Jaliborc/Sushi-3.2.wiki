@@ -1,5 +1,7 @@
 TextureDropdown is a [frame](http://wowprogramming.com/docs/widgets/frame) class which provides dropdowns for selecting [textures](http://www.wowpedia.org/API_Texture_SetTexture) or [backdrops](http://www.wowpedia.org/Backdrop). Inherits from [Dropdown](Dropdown). Uses [Group](Group) and [TextureButton](TextureButton) for the line listing.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/TextureDropdown.jpg)
+
 ### Methods
 |Name|Description|
 |:--|:--|

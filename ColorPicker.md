@@ -1,5 +1,7 @@
 ColorPicker is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) class which inherits from [CheckButton](CheckButton) and provides an interface for selecting color and alpha values.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/ColorPicker.jpg)
+
 ### Methods
 |Name|Description|
 |:--|:--|

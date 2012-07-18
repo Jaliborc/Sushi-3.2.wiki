@@ -1,5 +1,7 @@
 TextButton is a [button](http://wowprogramming.com/docs/widgets/Button) class which inherits from [ButtonBase](ButtonBase) and _UIPanelButtonTemplate2_.
 
+![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/TextButton.png)
+
 ### Methods
 |Name|Description|
 |:--|:--|
