@@ -16,6 +16,7 @@ This is a list of all Sushi classes. Keep in mind that all classes inherit the m
 |[HelpButton](HelpButton)|
 |[IconCheck](IconCheck)|
 |[PanelTab](PanelTab)|
+|[Slider](Slider)|
 |[TabButtons](TabButtons)|
 |[TabGroup](TabGroup)|
 |[TextButton](TextButton)|
