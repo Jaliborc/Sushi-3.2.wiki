@@ -5,39 +5,39 @@ This is a list of all Sushi classes, divided into categories exactly as they are
 ## Core
 These are the simplest base abstract classes, which cannot be initialized and simply exist to be inherited by others.
 
-|Class| Abstract |
-|:--|:--|
-|[Callable](Callable)| ✔️ |
-|[Labeled](Labeled)| ✔️ |
-|[Tipped](Tipped)| ✔️ |
+| Class | Abstract | Inherits |
+|:--|:--:|:--|
+|**[Callable](Callable)**| ✔️ | |
+|**[Labeled](Labeled)**| ✔️ | [Tipped](Tipped) |
+|**[Tipped](Tipped)**| ✔️ | [Callable](Callable) |
 
 ## Buttons
 Here are listed classes that exist for the sole purpose of creating simple clickable buttons.
 
-|Class| Abstract |
-|:--|:--|
-|[Clickable](Clickable)| ✔️ |
-|[GrayButton](GrayButton)| |
-|[Header](Header)| |
-|[Help](Help)| |
-|[RedButton](RedButton)| |
-|[TextedClickable](TextedClickable)| ✔️ |
+| Class | Abstract | Inherits |
+|:--|:--:|:--|
+|**[Clickable](Clickable)**| ✔️ | [Tipped](Tipped) |
+|**[GrayButton](GrayButton)**| | [RedButton](RedButton) |
+|**[Header](Header)**| | [Clickable](Clickable) |
+|**[Help](Help)**| | [Clickable](Clickable) |
+|**[RedButton](RedButton)**| | [TextedClickable](TextedClickable) |
+|**[TextedClickable](TextedClickable)**| ✔️ | [Clickable](Clickable) |
 
 ## CheckButtons
 Here are listed classes that implement more complex buttons, with a checkable behavior.
 
-|Class| Abstract |
-|:--|:--|
-|[Check](Check)| |
-|[ColorPicker](ColorPicker)| |
-|[ExpandCheck](ExpandCheck)| |
-|[IconChecck](IconChecck)| |
+| Class | Abstract | Inherits |
+|:--|:--:|:--|
+|**[Check](Check)**| | [TextedClickable](TextedClickable) |
+|**[ColorPicker](ColorPicker)**| | [TextedClickable](TextedClickable) |
+|**[ExpandCheck](ExpandCheck)**| | [Check](Check) |
+|**[IconChecck](IconChecck)**| | [Check](Check) |
 
 ## Dropdowns
 Here are listed classes that implement or make use of dropdown menus. They are extremely useful to avoid generating taint from using the default `UIDropDownMenu` API.
 
-|Class| Abstract |
-|:--|:--|
-|[DropButton](DropButton)| |
-|[DropChoice](DropChoice)| |
-|[Dropdown](Dropdown)| |
+| Class | Abstract | Inherits |
+|:--|:--:|:--|
+|**[DropButton](DropButton)**| | [Clickable](Clickable) |
+|**[DropChoice](DropChoice)**| | [Labeled](Labeled) |
+|**[Dropdown](Dropdown)**| | [Group](Group) |
