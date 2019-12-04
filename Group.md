@@ -5,15 +5,15 @@ Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherit
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetChildren(method), SetContent(method)|Sets the group's handler function for generating content.|
-| UpdateChildren(), Update()|Forces the group's content to re-build.|
-| CreateChild(name), Create(name)|Creates a new Sushi widget for the given class name and a binds it to the group's content and layout. Should be called only by the group's generation handler (see "SetChildren").|
-| CreateBreak(), AddBreak(), LineBreak()|Adds a break to the group's layout. Should be called only by the group's generation handler (see "SetChildren").|
-| BindChild(child), AppendChild(child), AddChild(child), Bind(child), Add(child), Append(child)|Adds the given frame to the group's layout. Should be called only by the group's generation handler (see "SetChildren").|
-| SetOrientation(orient)|Sets the orientation of the group's layout. Possible values are "VERTICAL" and "HORIZONTAL". Vertical by default.|
-| GetOrientation()|Returns the orientation for the group's layout.|
-| SetResizing(resize)|Sets in which direction the group should grow to fit all the content. Possible values are "VERTICAL" and "HORIZONTAL". Vertical by default.|
-| GetResizing()|Returns the group's resizing orientation.|
+| SetChildren(method) |Sets the group's handler function for generating content. |
+| UpdateChildren(), Update()| Forces the group's content to re-build.|
+| Add(name) |Creates a new Sushi widget for the given class name and a binds it to the group's content and layout. Should be called only by the group's generation handler (see "SetChildren"). |
+| AddBreak() |Adds a break to the group's layout. Should be called only by the group's generation handler.|
+| SetOrientation(orient) |Sets the orientation of the group's layout. Possible values are `VERTICAL` and 
+`HORIZONTAL`. |
+| GetOrientation() | Returns the orientation for the group's layout. |
+| SetResizing(resize)|Sets in which direction the group should grow to fit all the content. Possible values are `VERTICAL` and `HORIZONTAL`. |
+| GetResizing() | Returns the group's resizing orientation.|
 
 ### Calls
 |Name|Description|
@@ -25,6 +25,7 @@ Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherit
 ````lua
 local group = Sushi.Group(parent)
 group:SetPoint('TOPLEFT')
+group:SetOrientation('VERTICAL')
 group:SetChildren(function()
   for i = 1, 12 do
     group:Add('HelpButton').left = 0
