@@ -38,6 +38,6 @@ Here are listed classes that implement or make use of dropdown menus. They are e
 
 |Class| Abstract |
 |:--|:--|
-|[Choice](Choice)| |
 |[DropButton](DropButton)| |
+|[DropChoice](DropChoice)| |
 |[Dropdown](Dropdown)| |
