@@ -1,4 +1,4 @@
-DropChoice is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inherits from [Labeled](Labeled) and _UIDropDownMenuTemplate_.
+DropChoice is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Labeled](Labeled) and _UIDropDownMenuTemplate_.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Dropdown.png)
 
