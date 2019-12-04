@@ -1,4 +1,4 @@
-GlowBox is a [frame](http://wowprogramming.com/docs/widgets/Frame/) class which inherits from [CallHandler](CallHandler) and provides popup boxes as commonly found in in-game tutorials.
+GlowBox is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Callable](Callable) and provides popup boxes as commonly found in in-game tutorials.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/GlowBox.jpg)
 
@@ -14,10 +14,11 @@ GlowBox is a [frame](http://wowprogramming.com/docs/widgets/Frame/) class which 
 | OnClose|Fired when the box is closed by the user.|
 
 ### Example
-    myBox = SushiGlowBox()
-    myBox:SetText('This is the minimap. It shows the environment around your character.')
-    myBox:SetPoint('BOTTOM', Minimap, 'TOP')
-    
-    myBox:SetCall('OnClose', function(myBox)
-    	print('I guess you know what the minimap is.')
-    end)
+````lua
+local box = LibStub('Sushi-3.1').Glowbox()
+box:SetText('This is the minimap. It shows the environment around your character.')
+box:SetPoint('BOTTOM', Minimap, 'TOP')
+box:SetCall('OnClose', function(box)
+	print('I guess you know what the minimap is.')
+end)
+````
