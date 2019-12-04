@@ -1,4 +1,4 @@
-EditBox is an [editbox](http://wowprogramming.com/docs/widgets/EditBox) class which inherits from [Editable](Editable) and _InputBoxTemplate_.
+EditBox is an [editbox](https://wow.gamepedia.com/UIOBJECT_EditBox) class which inherits from [Editable](Editable) and _InputBoxTemplate_.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/EditBox.png)
 
