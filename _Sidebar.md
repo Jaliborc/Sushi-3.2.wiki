@@ -1,4 +1,4 @@
-# Sushi-3.0 :sushi:
+# Sushi-3.1 :sushi:
 **Documentation**  
 [Class Reference](Home)  
 [Best Practices](Best-practices)
