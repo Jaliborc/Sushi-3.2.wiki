@@ -41,3 +41,22 @@ Here are listed classes that implement or make use of dropdown menus. They are e
 |**[DropButton](DropButton)**| | [Clickable](Clickable) |
 |**[DropChoice](DropChoice)**| | [Labeled](Labeled) |
 |**[Dropdown](Dropdown)**| | [Group](Group) |
+
+## Editboxes
+Here are listed classes that implement regions of user-editable text.
+
+| Class | Abstract | Inherits |
+|:--|:--:|:--|
+|**[Editable](Editable)**| ✔️ | [Labeled](Labeled) |
+|**[BoxEdit](BoxEdit)**| | [Editable](Editable) |
+|**[DarkEdit](DarkEdit)**| | [Editable](Editable) |
+
+## Groups
+Here are listed classes that implement containers for other frames. They manage the creation, release and layout of their children automatically.
+
+| Class | Abstract | Inherits |
+|:--|:--:|:--|
+|**[CreditsGroup](CreditsGroup)**|  | [OptionsGroup](OptionsGroup) |
+|**[FauxScrollGroup](FauxScrollGroup)**| | [Group](Group) |
+|**[Group](Group)**| | [Callable](Callable) |
+|**[OptionsGroup](OptionsGroup)**| | [Group](Group) |
