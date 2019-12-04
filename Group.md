@@ -1,4 +1,4 @@
-Group is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inherits from [CallHandler](CallHandler) and allows to quickly generate entire menus. The menus are automatically updated and arranged.
+Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Callable](Callable) and allows to quickly generate entire menus. The menus are automatically updated and arranged.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Group.png)
 
@@ -22,23 +22,14 @@ Group is a [frame](http://wowprogramming.com/docs/widgets/frame) class which inh
 | OnInput|Fired whenever one of the group's children fires "OnInput", unless an "OnInput" handler is set for the child.|
 
 ### Example
-    myGroup = SushiGroup()
-    myGroup:SetContent(function()
-    	myPicker = myGroup:Create('ColorPicker') -- creates a SushiColorPicker
-    	myPicker:SetLabel('Fish Color')
-    	myPicker:SetValue(.8, 1, .8)
-    	
-    	myCheck = myGroup:Create('CheckButton')
-    	myCheck:SetLabel('Accept Frozen Fish')
-    	myCheck:SetValue(true)
-    	
-    	myGroup:AddBreak()
-    	
-    	myPicker = myGroup:Create('ColorPicker')
-    	myPicker:SetLabel('Meat Color')
-    	myPicker:SetValue(1, .8, .8)
-    	
-    	myCheck = myGroup:Create('CheckButton')
-    	myCheck:SetLabel('Accept Frozen Meat')
-    	myCheck:SetValue(false)
-    end)
+````lua
+local group = Sushi.Group(parent)
+group:SetPoint('TOPLEFT')
+group:SetChildren(function()
+  for i = 1, 12 do
+    group:Add('HelpButton').left = 0
+    group:Add('HelpButton').left = 0
+    group:AddBreak()
+  end
+end)
+````
