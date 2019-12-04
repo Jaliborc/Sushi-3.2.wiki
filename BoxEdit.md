@@ -1,4 +1,4 @@
-EditBox is an [editbox](http://wowprogramming.com/docs/widgets/EditBox) class which inherits from [TipOwner](TipOwner) and _InputBoxTemplate_.
+EditBox is an [editbox](http://wowprogramming.com/docs/widgets/EditBox) class which inherits from [Editable](Editable) and _InputBoxTemplate_.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/EditBox.png)
 
@@ -21,10 +21,12 @@ EditBox is an [editbox](http://wowprogramming.com/docs/widgets/EditBox) class wh
 | OnUpdate|Fired when when the editbox's text is changed by the user, after all the other calls have been fired.|
 
 ### Example
-    myEdit = SushiEditBox()
-    myEdit:SetLabel('Salutation')
-    myEdit:SetText("Welcome")
-    
-    myEdit:SetCall('OnTextChanged', function(myEdit, salutation)
-    	print(salutation .. " to World of Warcraft!")
-    end)
+````lua
+myEdit = SushiEditBox()
+myEdit:SetLabel('Salutation')
+myEdit:SetText("Welcome")
+
+myEdit:SetCall('OnTextChanged', function(myEdit, salutation)
+  print(salutation .. " to World of Warcraft!")
+end)
+````
