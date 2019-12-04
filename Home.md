@@ -7,7 +7,7 @@ These are the simplest base abstract classes, which cannot be initialized and si
 
 | Class | Abstract | Inherits |
 |:--|:--:|:--|
-|**[Callable](Callable)**| ✔️ | |
+|**[Callable](Callable)**| ✔️ | Base |
 |**[Labeled](Labeled)**| ✔️ | [Tipped](Tipped) |
 |**[Tipped](Tipped)**| ✔️ | [Callable](Callable) |
 
@@ -60,3 +60,12 @@ Here are listed classes that implement containers for other frames. They manage 
 |**[FauxScrollGroup](FauxScrollGroup)**| | [Group](Group) |
 |**[Group](Group)**| | [Callable](Callable) |
 |**[OptionsGroup](OptionsGroup)**| | [Group](Group) |
+
+## Miscellaneous
+Here are listed classes that do not fit the previous categories.
+
+| Class | Abstract | Inherits |
+|:--|:--:|:--|
+|**[Glowbox](Glowbox)**|  | [Callable](Callable) |
+|**[Popup](Popup)**| | Base |
+|**[Slider](Slider)**| | [Labeled](Labeled) |
