@@ -12,10 +12,10 @@ Callable also happens to be one of the most core classes of Sushi, and most othe
 ### Example
 
 ````lua
-someWidget:SetCall("OnTextChanged", function(self, text)
+someFrame:SetCall("OnTextChanged", function(self, text)
 	print("Text changed to:", text)
 end)
 
-someWidget:FireCalls("OnTextChanged", "Banana")
+someFrame:FireCalls("OnTextChanged", "Banana")
 // Text changed to: Banana
 ````
