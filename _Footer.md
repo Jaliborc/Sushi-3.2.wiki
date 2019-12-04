@@ -1,1 +1,1 @@
-This is the _Sushi-3.0_ wiki. [Wiki Home](https://github.com/Jaliborc/Sushi-3.0/wiki)
+This is the _Sushi-3.1_ wiki. [Wiki Home](https://github.com/Jaliborc/Sushi-3.1/wiki)
