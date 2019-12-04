@@ -1,6 +1,6 @@
 Callable is an abstract class which exposes methods for registering and firing custom widget events. Works much alike the native [SetScript](http://wowprogramming.com/docs/widgets/Frame/SetScript) and [GetScript](http://wowprogramming.com/docs/widgets/ScriptObject/GetScript) methods.
 
-Callable also happens to be the core class of Sushi, and all other classes derive from it.
+Callable also happens to be one of the most core classes of Sushi, and most other classes derive from it.
 
 ### Methods
 |Name|Description|
