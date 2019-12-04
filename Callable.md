@@ -1,6 +1,6 @@
-Callable is an abstract class which exposes methods for registering and firing custom widget events. Works much alike the native [SetScript](http://wowprogramming.com/docs/widgets/Frame/SetScript) and [GetScript](http://wowprogramming.com/docs/widgets/ScriptObject/GetScript) methods.
+Callable is an abstract class which exposes methods for registering and firing custom frame events. Calls works much alike the native [SetScript](https://wow.gamepedia.com/API_ScriptObject_SetScript) and [GetScript](https://wow.gamepedia.com/API_ScriptObject_GetScript) methods, except multiple handlers are supported for a single event. Registered handlers are cleared on `:Release`.
 
-Callable also happens to be one of the most core classes of Sushi, and most other classes derive from it.
+Callable also happens to be one of the most core classes of Sushi, and most other classes derive from it. Hence, many classes will display a _Call table_ in their documentation.
 
 ### Methods
 |Name|Description|
