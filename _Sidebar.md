@@ -1,6 +1,6 @@
 # Sushi-3.0 :sushi:
 **Documentation**  
-[Class Reference](Class-Reference)  
+[Class Reference](Home)  
 [Best Practices](Best-practices)
 
 **Feedback**  
