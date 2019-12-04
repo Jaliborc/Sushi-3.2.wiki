@@ -7,7 +7,8 @@ These are the simplest base abstract classes, which cannot be initialized and si
 
 | Class | Abstract | Inherits |
 |:--|:--:|:--|
-|**[Callable](Callable)**| ✔️ | Base |
+|**[Base](Base)**| ✔️ | [Poncho-2.0](https://github.com/Jaliborc/Poncho-2.0) |
+|**[Callable](Callable)**| ✔️ | [Base](Base) |
 |**[Labeled](Labeled)**| ✔️ | [Tipped](Tipped) |
 |**[Tipped](Tipped)**| ✔️ | [Callable](Callable) |
 
@@ -67,5 +68,5 @@ Here are listed classes that do not fit the previous categories.
 | Class | Abstract | Inherits |
 |:--|:--:|:--|
 |**[Glowbox](Glowbox)**|  | [Callable](Callable) |
-|**[Popup](Popup)**| | Base |
+|**[Popup](Popup)**| | [Base](Base) |
 |**[Slider](Slider)**| | [Labeled](Labeled) |
