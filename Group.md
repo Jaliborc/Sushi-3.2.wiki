@@ -5,12 +5,11 @@ Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherit
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetChildren(method) |Sets the group's handler function for generating content. |
-| UpdateChildren(), Update()| Forces the group's content to re-build.|
+| SetChildren(method) | Adds a group's handler function for generating content. |
+| UpdateChildren() | Forces the group's content to re-build.|
 | Add(name) |Creates a new Sushi widget for the given class name and a binds it to the group's content and layout. Should be called only by the group's generation handler (see "SetChildren"). |
 | AddBreak() |Adds a break to the group's layout. Should be called only by the group's generation handler.|
-| SetOrientation(orient) |Sets the orientation of the group's layout. Possible values are `VERTICAL` and 
-`HORIZONTAL`. |
+| SetOrientation(orient) |Sets the orientation of the group's layout. Possible values are `VERTICAL` and `HORIZONTAL`. |
 | GetOrientation() | Returns the orientation for the group's layout. |
 | SetResizing(resize)|Sets in which direction the group should grow to fit all the content. Possible values are `VERTICAL` and `HORIZONTAL`. |
 | GetResizing() | Returns the group's resizing orientation.|
@@ -18,8 +17,8 @@ Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherit
 ### Calls
 |Name|Description|
 |:--|:--|
-| OnUpdate|Fired whenever one of the group's children fires "OnUpdate", before re-initializing the content.|
-| OnInput|Fired whenever one of the group's children fires "OnInput", unless an "OnInput" handler is set for the child.|
+| OnResize | Fired whenever the group changes dimensions. |
+| OnChildren | Fired during the content generation stage. |
 
 ### Example
 ````lua
