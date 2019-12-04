@@ -18,6 +18,6 @@ This ensures that your assigned field is reset on release and does not interfere
 ### Do not load unused classes
 After fully developing your project, it's advised to not include the classes which you do not require. This measure will improve loading time and reduce RAM usage. For that purpose:
 
-1. Inside the directory of your add-on, navigate to `Sushi/classes`.
-2. On that particular folder, you will find a `.lua` file for each class.
+1. Inside the directory of the library, navigate to `classes`.
+2. On that particular folder structure, you will find a `.lua` file for each class.
 3. Remove the unused ones.
