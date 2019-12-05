@@ -21,6 +21,6 @@ local box = LibStub('Sushi-3.1').Glowbox()
 box:SetText('This is the minimap. It shows the environment around your character.')
 box:SetPoint('BOTTOM', Minimap, 'TOP')
 box:SetCall('OnClose', function(box)
-	print('I guess you know what the minimap is.')
+ print('I guess you know what the minimap is.')
 end)
 ````
