@@ -5,14 +5,14 @@ Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherit
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetChildren(method) | Adds a group's handler function for generating content. |
-| UpdateChildren() | Forces the group's content to re-build.|
-| Add(name) |Creates a new Sushi widget for the given class name and a binds it to the group's content and layout. Should be called only by the group's generation handler (see "SetChildren"). |
-| AddBreak() |Adds a break to the group's layout. Should be called only by the group's generation handler.|
-| SetOrientation(orient) |Sets the orientation of the group's layout. Possible values are `VERTICAL` and `HORIZONTAL`. |
-| GetOrientation() | Returns the orientation for the group's layout. |
-| SetResizing(resize)|Sets in which direction the group should grow to fit all the content. Possible values are `VERTICAL` and `HORIZONTAL`. |
-| GetResizing() | Returns the group's resizing orientation.|
+| SetChildren (call) | Adds a group's handler function for generating content. |
+| UpdateChildren | Forces the group's content to re-build.|
+| Add (name or object [, args]) | Adds a frame to the layout. If a Sushi class name is provided instead, generates a new object using `args`. |
+| AddBreak |Adds a break to the group's layout. Should be called only by the group's generation handler.|
+| SetOrientation (orient) |Sets the orientation of the group's layout. Possible values are `VERTICAL` and `HORIZONTAL`. |
+| GetOrientation | Returns the orientation for the group's layout. |
+| SetResizing (resize)|Sets in which direction the group should grow to fit all the content. Possible values are `VERTICAL` and `HORIZONTAL`. |
+| GetResizing | Returns the group's resizing orientation.|
 
 ### Calls
 |Name|Description|
