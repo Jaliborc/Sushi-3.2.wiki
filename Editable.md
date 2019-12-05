@@ -3,8 +3,8 @@ An abstract class for implementing interactive [editboxes](https://wow.gamepedia
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetValue (value) | Sets the text value of the object. Notice this is not the same as `:SetText`, which is the currently visible text. |
-| GetValue | Returns the text value of the object. |
+| SetValue (value) | Sets the text value of the object. |
+| GetValue | Returns the text value of the object. Notice this is not always the same as `:GetText`, which is the current edited text. |
 
 ### Calls
 |Name|Description|
