@@ -9,5 +9,5 @@ An abstract class for implementing interactive [editboxes](https://wow.gamepedia
 ### Calls
 |Name|Description|
 |:--|:--|
-| OnText (value), OnInput (value)| Fired when a new text value is confirmed by the user. Passes the new value. |
+| OnText (value), OnInput (value)| Fired when a new text value is confirmed by the user using the enter key. |
 | OnUpdate | Fired after `OnText` and `OnInput`. |
