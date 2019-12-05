@@ -7,6 +7,12 @@ Tipped is an abstract class which exposes methods for providing mouse-over widge
 | GetTip() | Returns the tooltip's header and body. |
 | GetTipAnchor() | Returns an appropriate tooltip anchor given the frame position on the screen. |
 
+### Calls
+|Name|Description|
+|:--|:--|
+| OnEnter | Fired on mouseover. |
+| OnLeave | Fired when the frame loses mouse focus. |
+
 ### Example
 ````lua
 someWidget:SetTip("Hello World!", "This is an hello world.")
