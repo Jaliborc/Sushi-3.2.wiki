@@ -5,8 +5,10 @@ Glowbox is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inher
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetText(text)|Sets the text to be displayed on the box.|
-| GetText()|Returns the text currently being displayed by the box.|
+| SetText (text)|Sets the text to be displayed on the box.|
+| GetText |Returns the text currently being displayed by the box.|
+| SetDirection (direction)|Sets the arrow direction. Valid values are `BOTTOM`, `TOP`, `LEFT` and `RIGHT`.|
+| GetDirection |Returns the current arrow direction.|
 
 ### Calls
 |Name|Description|
