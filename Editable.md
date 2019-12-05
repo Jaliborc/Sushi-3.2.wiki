@@ -1,4 +1,4 @@
-An abstract class for implementing interactive [editboxes](https://wow.gamepedia.com/UIOBJECT_EditBox).
+An abstract class for implementing interactive [editboxes](https://wow.gamepedia.com/UIOBJECT_EditBox). Inherits from [Labeled](Labeled).
 
 ### Methods
 |Name|Description|
