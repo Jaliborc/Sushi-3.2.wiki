@@ -9,7 +9,7 @@ Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherit
 | UpdateChildren | Forces the group content to re-build. |
 | Add (name or object [, args]) | Adds a frame to the layout. If a Sushi class name is provided, generates a new frame using `args`. Should only be called during `OnChildren`. |
 | AddBreak | Adds a break to the layout. Should only be called during `OnChildren`.|
-| SetOrientation (orientation) |Sets the orientation of the layout. Valid values are `VERTICAL` and `HORIZONTAL`. |
+| SetOrientation (orientation) |Sets the orientation of the group layout. Valid values are `VERTICAL` and `HORIZONTAL`. |
 | GetOrientation | Returns the orientation for the group's layout. |
 | SetResizing (resizing)|Sets in which direction the group should grow to fit all the content. Possible values are `VERTICAL` and `HORIZONTAL`. |
 | GetResizing | Returns the group's resizing orientation.|
