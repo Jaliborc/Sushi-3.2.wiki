@@ -21,7 +21,7 @@ ColorPicker is a color selection button which inherits from the [TextedClickable
 local picker = LibStub('Sushi-3.1').ColorPicker()
 picker:SetLabel('Lipstick Color')
 picker:SetValue(CreateColor(1,0,0))
-picker:SetCall('OnColor', function(myPicker, color)
+picker:SetCall('OnColor', function(picker, color)
  if color.r > .8 then
   print("Too much red.")
  elseif color.g < .4 then
