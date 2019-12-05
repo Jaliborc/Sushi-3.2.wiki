@@ -1,4 +1,5 @@
-TextButton is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [TextedClickable](TextedClickable). It does not provide any additional API.
+TextButton is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [TextedClickable](TextedClickable).  
+It does not provide any additional API.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/TextButton.png)
 
