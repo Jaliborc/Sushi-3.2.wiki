@@ -7,7 +7,6 @@ These are the simplest base abstract classes, which cannot be initialized and si
 
 | Class | Abstract | Inherits |
 |:--|:--:|:--|
-|**[Base](Base)**| ✔️ | [Poncho-2.0](https://github.com/Jaliborc/Poncho-2.0) |
 |**[Callable](Callable)**| ✔️ | [Base](Base) |
 |**[Labeled](Labeled)**| ✔️ | [Tipped](Tipped) |
 |**[Tipped](Tipped)**| ✔️ | [Callable](Callable) |
