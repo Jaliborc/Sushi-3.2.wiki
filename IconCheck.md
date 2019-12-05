@@ -11,7 +11,7 @@ IconCheck is a class which inherits from [Check](Check) and provides [checkbutto
 local check = LibStub('Sushi-3.1').IconCheck()
 check:SetIcon('Interface/Addons/MyAddon/NorrisPic.tga')
 check:SetLabel('Chuck Norris')
-check:SetCall('OnClick', function(myButton, checked)
+check:SetCall('OnClick', function(check, mouseButton, checked)
   if checked then
     print("You cannot enable Chuck Norris, Chuck Norris never disables.")
   else
