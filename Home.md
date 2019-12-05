@@ -31,7 +31,7 @@ Here are listed classes that implement more complex buttons, with a checkable be
 |**[Check](Check)**| | [TextedClickable](TextedClickable) |
 |**[ColorPicker](ColorPicker)**| | [TextedClickable](TextedClickable) |
 |**[ExpandCheck](ExpandCheck)**| | [Check](Check) |
-|**[IconChecck](IconChecck)**| | [Check](Check) |
+|**[IconCheck](IconCheck)**| | [Check](Check) |
 
 ## Dropdowns
 Here are listed classes that implement or make use of dropdown menus. They are extremely useful to avoid generating taint from using the default `UIDropDownMenu` API.
