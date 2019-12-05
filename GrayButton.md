@@ -1,5 +1,4 @@
-GrayButton is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [RedButton](RedButton) and provides buttons with constant gray backgrounds, even when not disabled.  
-It does not provide any additional API.
+GrayButton is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [RedButton](RedButton) and provides buttons with constant gray backgrounds, even when not disabled.It does not provide any additional API.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/GrayButton.png)
 
