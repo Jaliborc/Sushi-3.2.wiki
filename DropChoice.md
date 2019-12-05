@@ -30,10 +30,10 @@ myMenu:AddChoice('Grouper')
 myMenu:AddChoice('None')
 
 myMenu:SetCall('OnInput', function(self, value)
-	if value == 'None' then
-		print('Not hungry?')
-	else
-		print('You cannot have it.')
-	end
+ if value == 'None' then
+  print('Not hungry?')
+ else
+  print('You cannot have it.')
+ end
 end)
 ````
