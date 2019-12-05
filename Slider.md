@@ -14,7 +14,7 @@ Slider is a [slider](https://wow.gamepedia.com/UIOBJECT_Slider) class which inhe
 |Name|Description|
 |:--|:--|
 | OnValue (value), OnInput (value)| Fired when the slider's value is changed by the user. Passes the new value. |
-| OnUpdate | Fired after `OnValue` and `OnInput`.|
+| OnUpdate | Fired after `OnValue` and `OnInput` when user interaction is complete. |
 
 ### Example
 ````lua
