@@ -8,19 +8,12 @@ Check is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) cla
 | SetValue(checked)| Alias for "SetChecked".|
 | GetValue()| Alias for "GetChecked".|
 
-### Calls
-|Name|Description|
-|:--|:--|
-| OnClick(checked), OnInput(checked) | Fired on click. Passes whether the widget is checked. |
-| OnUpdate() | Fired on click, after the other calls.|
-
 ### Example
 ````lua
-myButton = LibStub('Sushi-3.1').Check()
-myButton:SetLabel('Salmon')
-myButton:SetSmall(true)
-
-myButton:SetCall('OnClick', function(myButton, checked)
+local check = LibStub('Sushi-3.1').Check()
+check:SetLabel('Salmon')
+check:SetSmall(true)
+check:SetCall('OnClick', function(check, mouseButton, checked)
   if checked then
     print("You can have small salmon.")
   else
