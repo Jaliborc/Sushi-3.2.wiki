@@ -3,7 +3,7 @@ Abstract class for implementing variable width buttons with text. Inherits from 
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetLabel(text) | Alias for `:SetText` |
-| GetLabel() | Alias for `:GetText` |
-| SetSmall(small) | Sets whether to use smaller fonts. |
-| IsSmall() | Returns if small fonts are enabled. |
+| SetLabel (text) | Alias for `:SetText` |
+| GetLabel | Alias for `:GetText` |
+| SetSmall (small) | Sets whether to use smaller fonts. |
+| IsSmall | Returns if small fonts are enabled. |
