@@ -5,8 +5,8 @@ Check is a [checkbutton](https://wow.gamepedia.com/UIOBJECT_CheckButton) class w
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetValue(checked)| Alias for "SetChecked".|
-| GetValue()| Alias for "GetChecked".|
+| SetValue(checked)| Alias for `:SetChecked`.|
+| GetValue()| Alias for `:GetChecked`.|
 
 ### Example
 ````lua
