@@ -1,4 +1,4 @@
-Check is a [checkbutton](http://wowprogramming.com/docs/widgets/CheckButton) class which inherits from the [TextedClickable](TextedClickable) class.
+Check is a [checkbutton](https://wow.gamepedia.com/UIOBJECT_CheckButton) class which inherits from the [TextedClickable](TextedClickable) class.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/CheckButton.png)
 
