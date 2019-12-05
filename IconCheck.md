@@ -4,7 +4,7 @@ IconCheck is a class which inherits from [Check](Check) and provides [checkbutto
 |Name|Description|
 |:--|:--|
 | SetIcon (icon)|Sets the texture file to be displayed by the widget.|
-| GetIcon ()|Returns the current texture file being displayed by the widget.|
+| GetIcon |Returns the current texture file being displayed by the widget.|
 
 ### Example
 ````lua
