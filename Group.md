@@ -5,8 +5,8 @@ Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherit
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetChildren (call) | Adds a group's handler function for generating content. |
-| UpdateChildren | Forces the group's content to re-build.|
+| SetChildren (call) | Adds an `OnChildren` handler function for generating content and forces an update. |
+| UpdateChildren | Forces the group's content to re-build. |
 | Add (name or object [, args]) | Adds a frame to the layout. If a Sushi class name is provided, generates a new frame using `args`. Should only be called during `OnChildren`. |
 | AddBreak | Adds a break to the layout. Should only be called during `OnChildren`.|
 | SetOrientation (orient) |Sets the orientation of the group's layout. Possible values are `VERTICAL` and `HORIZONTAL`. |
