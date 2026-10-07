@@ -1,3 +1,5 @@
+![Sushi-3.2 class dependency graph](dependency-graph.svg)
+
 This is a list of all Sushi classes, divided into categories exactly as they are in the `classes` directory. Keep in mind that all classes inherit the methods from their frame types and parent classes, unless overwritten. Classes are implemented using [Poncho-2.0](https://github.com/Jaliborc/Poncho-2.0), so they also inherit the methods provided by the library (see [Base](Base)).
 
 ## Core

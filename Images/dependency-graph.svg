@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="890" viewBox="0 0 1780 890" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1780" height="890" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,3.5 L0,7 Z" fill="#93a6c4"/></marker><marker id="ax" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,3.5 L0,7 Z" fill="#c9a24a"/></marker></defs>
+<rect x="1420" y="30" width="330" height="56" rx="8" fill="#f6f8fb" stroke="#c8d2e0" stroke-width="1"/>
+<line x1="1438" y1="50" x2="1474" y2="50" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="1482" y="54" font-size="12" fill="#3a4a63">inheritance (child → parent)</text>
+<line x1="1438" y1="68" x2="1474" y2="68" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ax)"/>
+<text x="1482" y="72" font-size="12" fill="#3a4a63">other relationships</text>
+<g>
+<path d="M 890.0 188.0 C 890.0 109.0, 890.0 109.0, 890.0 30.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 890.0 300.0 C 890.0 221.0, 890.0 221.0, 890.0 142.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1114.0 412.0 C 1114.0 333.0, 890.0 333.0, 890.0 254.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1450.0 524.0 C 1450.0 445.0, 1114.0 445.0, 1114.0 366.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1226.0 524.0 C 1226.0 445.0, 1114.0 445.0, 1114.0 366.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1002.0 636.0 C 1002.0 557.0, 1226.0 557.0, 1226.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 890.0 748.0 C 890.0 669.0, 1002.0 669.0, 1002.0 590.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1114.0 860.0 C 1114.0 781.0, 890.0 781.0, 890.0 702.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 778.0 636.0 C 778.0 557.0, 1226.0 557.0, 1226.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 554.0 636.0 C 554.0 557.0, 1226.0 557.0, 1226.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 330.0 636.0 C 330.0 557.0, 1226.0 557.0, 1226.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 442.0 748.0 C 442.0 669.0, 1002.0 669.0, 1002.0 590.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 890.0 860.0 C 890.0 781.0, 442.0 781.0, 442.0 702.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 666.0 860.0 C 666.0 781.0, 442.0 781.0, 442.0 702.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 666.0 748.0 C 666.0 669.0, 1002.0 669.0, 1002.0 590.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 106.0 636.0 C 106.0 557.0, 1226.0 557.0, 1226.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 330.0 524.0 C 330.0 445.0, 890.0 445.0, 890.0 366.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1226.0 636.0 C 1226.0 557.0, 1450.0 557.0, 1450.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1450.0 636.0 C 1450.0 557.0, 1450.0 557.0, 1450.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1114.0 748.0 C 1114.0 669.0, 1450.0 669.0, 1450.0 590.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1338.0 748.0 C 1338.0 669.0, 1450.0 669.0, 1450.0 590.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 890.0 412.0 C 890.0 333.0, 890.0 333.0, 890.0 254.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 554.0 524.0 C 554.0 445.0, 890.0 445.0, 890.0 366.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 778.0 524.0 C 778.0 445.0, 890.0 445.0, 890.0 366.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1002.0 524.0 C 1002.0 445.0, 890.0 445.0, 890.0 366.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 666.0 412.0 C 666.0 333.0, 890.0 333.0, 890.0 254.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1674.0 636.0 C 1674.0 557.0, 1450.0 557.0, 1450.0 478.0" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 306.0 524.0 C 306.0 557.0, 82.0 557.0, 82.0 590.0" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ax)"/>
+<text x="301.0" y="557.0" text-anchor="end" font-size="10" font-style="italic" fill="#8a6d25">ButtonClass</text>
+<path d="M 82.0 636.0 C 82.0 557.0, 306.0 557.0, 306.0 478.0" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ax)"/>
+<text x="77.0" y="557.0" text-anchor="end" font-size="10" font-style="italic" fill="#8a6d25">SetSublevel</text>
+<path d="M 1202.0 636.0 C 1202.0 557.0, 306.0 557.0, 306.0 478.0" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ax)"/>
+<text x="1197.0" y="557.0" text-anchor="end" font-size="10" font-style="italic" fill="#8a6d25">opens</text>
+</g>
+<g>
+<rect x="814.0" y="142.0" width="152" height="46" rx="8" fill="#fdeef0" stroke="#c96a7e" stroke-width="1.6"/>
+<text x="890.0" y="164.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#8f3b4d">Base</text>
+<text x="890.0" y="180.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#8f3b4d">abstract</text>
+<rect x="814.0" y="254.0" width="152" height="46" rx="8" fill="#fdeef0" stroke="#c96a7e" stroke-width="1.6"/>
+<text x="890.0" y="276.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#8f3b4d">Callable</text>
+<text x="890.0" y="292.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#8f3b4d">abstract</text>
+<rect x="1038.0" y="366.0" width="152" height="46" rx="8" fill="#fdeef0" stroke="#c96a7e" stroke-width="1.6"/>
+<text x="1114.0" y="388.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#8f3b4d">Tipped</text>
+<text x="1114.0" y="404.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#8f3b4d">abstract</text>
+<rect x="1374.0" y="478.0" width="152" height="46" rx="8" fill="#fdeef0" stroke="#c96a7e" stroke-width="1.6"/>
+<text x="1450.0" y="500.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#8f3b4d">Labeled</text>
+<text x="1450.0" y="516.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#8f3b4d">abstract</text>
+<rect x="1150.0" y="478.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="1226.0" y="500.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">Clickable</text>
+<text x="1226.0" y="516.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#3b7a4d">abstract</text>
+<rect x="926.0" y="590.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="1002.0" y="612.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">TextedClickable</text>
+<text x="1002.0" y="628.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#3b7a4d">abstract</text>
+<rect x="814.0" y="702.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="890.0" y="730.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">RedButton</text>
+<rect x="1038.0" y="814.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="1114.0" y="842.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">GrayButton</text>
+<rect x="702.0" y="590.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="778.0" y="618.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">HelpButton</text>
+<rect x="478.0" y="590.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="554.0" y="618.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">Header</text>
+<rect x="254.0" y="590.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="330.0" y="618.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">ExpandHeader</text>
+<rect x="366.0" y="702.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="442.0" y="730.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">Check</text>
+<rect x="814.0" y="814.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="890.0" y="842.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">IconCheck</text>
+<rect x="590.0" y="814.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="666.0" y="842.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">ExpandCheck</text>
+<rect x="590.0" y="702.0" width="152" height="46" rx="8" fill="#eef9f0" stroke="#6aa57e" stroke-width="1.6"/>
+<text x="666.0" y="730.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#3b7a4d">ColorPicker</text>
+<rect x="30.0" y="590.0" width="152" height="46" rx="8" fill="#fbf3e8" stroke="#c9a24a" stroke-width="1.6"/>
+<text x="106.0" y="618.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#8a6d25">DropButton</text>
+<rect x="254.0" y="478.0" width="152" height="46" rx="8" fill="#fbf3e8" stroke="#c9a24a" stroke-width="1.6"/>
+<text x="330.0" y="506.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#8a6d25">Dropdown</text>
+<rect x="1150.0" y="590.0" width="152" height="46" rx="8" fill="#fbf3e8" stroke="#c9a24a" stroke-width="1.6"/>
+<text x="1226.0" y="618.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#8a6d25">DropChoice</text>
+<rect x="1374.0" y="590.0" width="152" height="46" rx="8" fill="#f0f0fb" stroke="#7e7ec9" stroke-width="1.6"/>
+<text x="1450.0" y="612.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#4d4d8f">Editable</text>
+<text x="1450.0" y="628.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#4d4d8f">abstract</text>
+<rect x="1038.0" y="702.0" width="152" height="46" rx="8" fill="#f0f0fb" stroke="#7e7ec9" stroke-width="1.6"/>
+<text x="1114.0" y="730.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#4d4d8f">BoxEdit</text>
+<rect x="1262.0" y="702.0" width="152" height="46" rx="8" fill="#f0f0fb" stroke="#7e7ec9" stroke-width="1.6"/>
+<text x="1338.0" y="730.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#4d4d8f">DarkEdit</text>
+<rect x="814.0" y="366.0" width="152" height="46" rx="8" fill="#efeaf6" stroke="#9a7ec9" stroke-width="1.6"/>
+<text x="890.0" y="394.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#5d4d8f">Group</text>
+<rect x="478.0" y="478.0" width="152" height="46" rx="8" fill="#efeaf6" stroke="#9a7ec9" stroke-width="1.6"/>
+<text x="554.0" y="506.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#5d4d8f">FauxScroll</text>
+<rect x="702.0" y="478.0" width="152" height="46" rx="8" fill="#efeaf6" stroke="#9a7ec9" stroke-width="1.6"/>
+<text x="778.0" y="506.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#5d4d8f">OptionsGroup</text>
+<rect x="926.0" y="478.0" width="152" height="46" rx="8" fill="#efeaf6" stroke="#9a7ec9" stroke-width="1.6"/>
+<text x="1002.0" y="506.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#5d4d8f">Popup</text>
+<rect x="590.0" y="366.0" width="152" height="46" rx="8" fill="#eef6fa" stroke="#5f9fc9" stroke-width="1.6"/>
+<text x="666.0" y="394.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#2f6a8f">Glowbox</text>
+<rect x="1598.0" y="590.0" width="152" height="46" rx="8" fill="#eef6fa" stroke="#5f9fc9" stroke-width="1.6"/>
+<text x="1674.0" y="618.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#2f6a8f">Slider</text>
+<rect x="814.0" y="30.0" width="152" height="46" rx="8" fill="#f5efe4" stroke="#b09a5f" stroke-width="1.6"/>
+<text x="890.0" y="52.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#7a6a35">Poncho</text>
+<text x="890.0" y="68.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#7a6a35">Poncho-2.0</text>
+</g>
+</svg>
