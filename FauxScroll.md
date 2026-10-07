@@ -1,4 +1,4 @@
-FauxScroll is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Group](Group) and adds a scroll bar using the native `FauxScrollFrameTemplate`. It is designed for layouts with a fixed number of displayed rows and a potentially larger total number of entries.
+FauxScroll is a [frame](https://warcraft.wiki.gg/wiki/UIOBJECT_Frame) class which inherits from [Group](Group) and adds a scroll bar using the native `FauxScrollFrameTemplate`. It is designed for layouts with a fixed number of displayed rows and a potentially larger total number of entries.
 
 Unlike [Group](Group), only the currently visible entries should be added to the layout, and re-added as the user scrolls.
 

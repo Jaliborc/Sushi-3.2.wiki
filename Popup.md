@@ -1,4 +1,4 @@
-Popup is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Group](Group) and provides taint-free static popups, styled like the native `StaticPopup` dialogs. Multiple popups may be displayed at once and are automatically stacked below one another, including native popups.
+Popup is a [frame](https://warcraft.wiki.gg/wiki/UIOBJECT_Frame) class which inherits from [Group](Group) and provides taint-free static popups, styled like the native `StaticPopup` dialogs. Multiple popups may be displayed at once and are automatically stacked below one another, including native popups.
 
 ### Input Table
 Popups are generated from a table of options, mirroring the native `StaticPopupDialogs` API. Recognized keys:

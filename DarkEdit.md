@@ -1,4 +1,4 @@
-DarkEdit is an [editbox](https://wow.gamepedia.com/UIOBJECT_EditBox) class which inherits from [Editable](Editable) and implements the small, dark, centered value display commonly seen next to sliders, styled after the native `InputBoxScriptTemplate`. It is used internally by [Slider](Slider).
+DarkEdit is an [editbox](https://warcraft.wiki.gg/wiki/UIOBJECT_EditBox) class which inherits from [Editable](Editable) and implements the small, dark, centered value display commonly seen next to sliders, styled after the native `InputBoxScriptTemplate`. It is used internally by [Slider](Slider).
 
 Unlike a regular editbox, `DarkEdit` automatically resizes to fit the current value, and it supports a pattern where `%s` is replaced by the value, with the surrounding text displayed on a separate, non-editable background.
 

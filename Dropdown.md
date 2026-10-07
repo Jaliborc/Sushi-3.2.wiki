@@ -1,4 +1,4 @@
-Dropdown is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Group](Group) and implements taint-free dropdown menus. It does **not** use the `UIDropDownMenu` API, hence it is safe to use in secure contexts.
+Dropdown is a [frame](https://warcraft.wiki.gg/wiki/UIOBJECT_Frame) class which inherits from [Group](Group) and implements taint-free dropdown menus. It does **not** use the `UIDropDownMenu` API, hence it is safe to use in secure contexts.
 
 It is normally not created directly: [DropChoice](Choice) and [DropButton](DropButton):`SetSublevel` generate them for you. Each open dropdown is a pooled instance, closed automatically by mouse-out, clicking elsewhere, or pressing `Escape`.
 

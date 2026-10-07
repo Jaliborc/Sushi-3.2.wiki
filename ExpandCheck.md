@@ -1,4 +1,4 @@
-ExpandCheck is a [checkbutton](https://wow.gamepedia.com/UIOBJECT_CheckButton) class which inherits from [Check](Check) and adds an extra plus/minus toggle button to the left of the checkbox. It is useful for rows that can both be enabled/disabled and expanded to reveal more content.
+ExpandCheck is a [checkbutton](https://warcraft.wiki.gg/wiki/UIOBJECT_CheckButton) class which inherits from [Check](Check) and adds an extra plus/minus toggle button to the left of the checkbox. It is useful for rows that can both be enabled/disabled and expanded to reveal more content.
 
 ### Methods
 |Name|Description|

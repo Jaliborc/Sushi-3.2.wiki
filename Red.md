@@ -1,4 +1,4 @@
-RedButton is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [TextedClickable](TextedClickable) and provides the standard blue/gray push buttons found throughout the game, styled after the native `UIPanelButtonNoTooltipTemplate`. It does not provide any additional API.
+RedButton is a [button](https://warcraft.wiki.gg/wiki/Widget_API#Button) class which inherits from [TextedClickable](TextedClickable) and provides the standard blue/gray push buttons found throughout the game, styled after the native `UIPanelButtonNoTooltipTemplate`. It does not provide any additional API.
 
 ### Example
 ````lua

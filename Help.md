@@ -1,4 +1,4 @@
-HelpButton is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [Clickable](Clickable) and provides buttons with a question mark appearance. It does not expose any additional API.
+HelpButton is a [button](https://warcraft.wiki.gg/wiki/Widget_API#Button) class which inherits from [Clickable](Clickable) and provides buttons with a question mark appearance. It does not expose any additional API.
 
 ### Example
 ````lua

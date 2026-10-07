@@ -1,4 +1,4 @@
-ExpandHeader is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [Clickable](Clickable) and provides section headers with an expand/collapse arrow, styled after the native `SettingsExpandableSectionTemplate` used in the game's settings panels.
+ExpandHeader is a [button](https://warcraft.wiki.gg/wiki/Widget_API#Button) class which inherits from [Clickable](Clickable) and provides section headers with an expand/collapse arrow, styled after the native `SettingsExpandableSectionTemplate` used in the game's settings panels.
 
 Unlike [Header](Header), clicking the header does not simply fire `OnClick`, it also toggles its checked (expanded) state. This makes it ideal for collapsing/uncollapsing the contents of a [Group](Group).
 

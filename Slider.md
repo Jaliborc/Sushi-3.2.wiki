@@ -1,4 +1,4 @@
-Slider is a [slider](https://wow.gamepedia.com/UIOBJECT_Slider) class which inherits from [Labeled](Labeled) and uses the native `OptionsSliderTemplate`. It uses a [DarkEdit](DarkEdit) internally to display and edit the current value, and supports mouse-wheel interaction.
+Slider is a [slider](https://warcraft.wiki.gg/wiki/UIOBJECT_Slider) class which inherits from [Labeled](Labeled) and uses the native `OptionsSliderTemplate`. It uses a [DarkEdit](DarkEdit) internally to display and edit the current value, and supports mouse-wheel interaction.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Slider.png)
 

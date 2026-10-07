@@ -1,4 +1,4 @@
-OptionsGroup is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Group](Group) and implements an entry in the in-game **Settings** panel, registered through the native `Settings` API. It is the recommended way to build addon settings screens with Sushi.
+OptionsGroup is a [frame](https://warcraft.wiki.gg/wiki/UIOBJECT_Frame) class which inherits from [Group](Group) and implements an entry in the in-game **Settings** panel, registered through the native `Settings` API. It is the recommended way to build addon settings screens with Sushi.
 
 ### Methods
 |Name|Description|

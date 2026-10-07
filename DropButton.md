@@ -1,4 +1,4 @@
-DropButton is a [checkbutton](https://wow.gamepedia.com/UIOBJECT_CheckButton) class which inherits from [Clickable](Clickable) and implements a single line of a [Dropdown](Dropdown) menu, styled after the native `UIDropDownMenuButtonTemplate`. It supports icons, check marks (including radio mode), tooltips and an expand arrow for submenus.
+DropButton is a [checkbutton](https://warcraft.wiki.gg/wiki/UIOBJECT_CheckButton) class which inherits from [Clickable](Clickable) and implements a single line of a [Dropdown](Dropdown) menu, styled after the native `UIDropDownMenuButtonTemplate`. It supports icons, check marks (including radio mode), tooltips and an expand arrow for submenus.
 
 ### Methods
 |Name|Description|

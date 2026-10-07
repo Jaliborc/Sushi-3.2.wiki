@@ -1,4 +1,4 @@
-Glowbox is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Callable](Callable) and provides popup boxes as commonly found in in-game tutorials.
+Glowbox is a [frame](https://warcraft.wiki.gg/wiki/UIOBJECT_Frame) class which inherits from [Callable](Callable) and provides popup boxes as commonly found in in-game tutorials.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/GlowBox.jpg)
 

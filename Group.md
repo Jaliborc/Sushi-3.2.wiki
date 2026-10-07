@@ -1,4 +1,4 @@
-Group is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inherits from [Callable](Callable) and allows to quickly generate entire menus. The menus are automatically updated and arranged.
+Group is a [frame](https://warcraft.wiki.gg/wiki/UIOBJECT_Frame) class which inherits from [Callable](Callable) and allows to quickly generate entire menus. The menus are automatically updated and arranged.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Group.png)
 

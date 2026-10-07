@@ -1,4 +1,4 @@
-DropChoice is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [Labeled](Labeled) and provides a single-choice dropdown, styled after the native `WowStyle1DropdownTemplate`. Clicking it opens a taint-free menu generated with the native `Menu` API.
+DropChoice is a [button](https://warcraft.wiki.gg/wiki/Widget_API#Button) class which inherits from [Labeled](Labeled) and provides a single-choice dropdown, styled after the native `WowStyle1DropdownTemplate`. Clicking it opens a taint-free menu generated with the native `Menu` API.
 
 ### Methods
 |Name|Description|

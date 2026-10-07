@@ -1,4 +1,4 @@
-Header is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [Clickable](Clickable) and provides buttons that only display text. Unless a width is specified using `:SetWidth`, headers  automatically resize to fill their parents width.
+Header is a [button](https://warcraft.wiki.gg/wiki/Widget_API#Button) class which inherits from [Clickable](Clickable) and provides buttons that only display text. Unless a width is specified using `:SetWidth`, headers  automatically resize to fill their parents width.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/Header.png)
 

@@ -1,4 +1,4 @@
-GrayButton is a [button](https://wow.gamepedia.com/Widget_API#Button) class which inherits from [RedButton](Red) and provides buttons with a constant gray background, even when enabled. It is typically used for secondary actions.
+GrayButton is a [button](https://warcraft.wiki.gg/wiki/Widget_API#Button) class which inherits from [RedButton](Red) and provides buttons with a constant gray background, even when enabled. It is typically used for secondary actions.
 
 It does not provide any additional API.
 
