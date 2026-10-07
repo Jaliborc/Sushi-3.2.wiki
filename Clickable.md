@@ -4,5 +4,5 @@ Abstract class that implements a click event. Inherits from [Tipped](Tipped).
 |Name|Description|
 |:--|:--|
 | OnClick (button [,value]) | Fired when clicked. Provides a value if `:GetValue` is implemented. |
-| OnInput ([value]) | Fired when a clicked after `OnClick`. |
-| OnUpdate | Fired when a clicked after `OnInput`. |
+| OnInput ([value]) | Fired when clicked after `OnClick`. |
+| OnUpdate | Fired when clicked after `OnInput`. |

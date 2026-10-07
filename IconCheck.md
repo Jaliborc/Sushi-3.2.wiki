@@ -1,4 +1,4 @@
-IconCheck is a class which inherits from [Check](Check) and provides [checkbuttons](https://wow.gamepedia.com/UIOBJECT_CheckButton) with illustrative icons.
+IconCheck is a class which inherits from [Check](Check) and provides [checkbuttons](https://wow.gamepedia.com/UIOBJECT_CheckButton) with illustrative icons displayed to the left of the checkbox.
 
 ### Methods
 |Name|Description|
@@ -8,7 +8,7 @@ IconCheck is a class which inherits from [Check](Check) and provides [checkbutto
 
 ### Example
 ````lua
-local check = LibStub('Sushi-3.1').IconCheck()
+local check = LibStub('Sushi-3.2').IconCheck()
 check:SetIcon('Interface/Addons/MyAddon/NorrisPic.tga')
 check:SetLabel('Chuck Norris')
 check:SetCall('OnClick', function(check, mouseButton, checked)

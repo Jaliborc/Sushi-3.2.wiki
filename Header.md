@@ -14,9 +14,9 @@ Header is a [button](https://wow.gamepedia.com/Widget_API#Button) class which in
 
 ### Example
 ````lua
-local title = LibStub('Sushi-3.1').Header(parent, 'Header')
+local title = LibStub('Sushi-3.2').Header(parent, 'Header')
 title:SetUnderlined(true)
 
-local text = LibStub('Sushi-3.1').Header(parent, nil, 'GameFontHighlightSmall')
+local text = LibStub('Sushi-3.2').Header(parent, nil, 'GameFontHighlightSmall')
 text:SetText('This is the power of headers. Great for writing text and sectioning menus.')
 ````

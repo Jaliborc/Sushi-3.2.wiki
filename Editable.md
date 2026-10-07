@@ -11,3 +11,5 @@ An abstract class for implementing interactive [editboxes](https://wow.gamepedia
 |:--|:--|
 | OnText (value), OnInput (value)| Fired when a new text value is confirmed by the user using the enter key. |
 | OnUpdate | Fired after `OnText` and `OnInput`. |
+
+Pressing `Escape` reverts the edited text back to the last confirmed value.

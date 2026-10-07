@@ -5,8 +5,9 @@ Callable also happens to be one of the most core classes of Sushi, and most othe
 ### Methods
 |Name|Description|
 |:--|:--|
-| SetCall (event, handler)| Sets the widget's handler function for the event. |
-| GetCalls (event)| Returns the widget's handler functions for the event. |
+| SetCall (event, handler [,index])| Sets the widget's handler function for the event. If `index` is provided, an existing handler is replaced. |
+| GetCall (event [,index])| Returns a handler function for the event. |
+| GetCalls (event)| Returns the list of handler functions for the event. |
 | FireCalls (event, ...)| Calls the widget's handler functions for the event with the given arguments. Generally, should only be called by the class implementation.|
 
 ### Example
@@ -17,5 +18,5 @@ someFrame:SetCall("OnTextChanged", function(self, text)
 end)
 
 someFrame:FireCalls("OnTextChanged", "Banana")
-// Text changed to: Banana
+-- Text changed to: Banana
 ````

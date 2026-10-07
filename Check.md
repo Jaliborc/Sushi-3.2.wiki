@@ -1,4 +1,4 @@
-Check is a [checkbutton](https://wow.gamepedia.com/UIOBJECT_CheckButton) class which inherits from the [TextedClickable](TextedClickable) class.
+Check is a [checkbutton](https://wow.gamepedia.com/UIOBJECT_CheckButton) class which inherits from the [TextedClickable](TextedClickable) class and provides the standard in-game checkbox appearance, using the native `UI-CheckBox-*` textures.
 
 ![Preview](https://github.com/jaliborc/Sushi-3.0/wiki/Images/CheckButton.png)
 
@@ -8,9 +8,12 @@ Check is a [checkbutton](https://wow.gamepedia.com/UIOBJECT_CheckButton) class w
 | SetValue (checked)| Alias for `:SetChecked`.|
 | GetValue | Alias for `:GetChecked`.|
 
+### Calls
+Inherited from [Clickable](Clickable): `OnClick (button [,value])`, `OnInput`, `OnUpdate`. `value` is the checked state.
+
 ### Example
 ````lua
-local check = LibStub('Sushi-3.1').Check()
+local check = LibStub('Sushi-3.2').Check()
 check:SetLabel('Salmon')
 check:SetSmall(true)
 check:SetCall('OnClick', function(check, mouseButton, checked)

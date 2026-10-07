@@ -17,7 +17,7 @@ Glowbox is a [frame](https://wow.gamepedia.com/UIOBJECT_Frame) class which inher
 
 ### Example
 ````lua
-local box = LibStub('Sushi-3.1').Glowbox()
+local box = LibStub('Sushi-3.2').Glowbox()
 box:SetText('This is the minimap. It shows the environment around your character.')
 box:SetPoint('BOTTOM', Minimap, 'TOP')
 box:SetCall('OnClose', function(box)
