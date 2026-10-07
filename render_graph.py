@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Render the Sushi-3.2 class hierarchy as a dependency graph (SVG).
-No external dependencies: layered layout + hand-built SVG string.
-Edges point child -> parent (inheritance)."""
+Single-column, tall layout: tighter horizontal spacing and wider row
+gaps so the result is noticeably taller than it is wide. No external
+dependencies. Edges point child -> parent (inheritance)."""
 import sys
 
-# node -> parents, plus styling
 NODES = {
     "Base":            (["Poncho"],    "#fdeef0", "#c96a7e", "#8f3b4d", "abstract"),
     "Callable":        (["Base"],      "#fdeef0", "#c96a7e", "#8f3b4d", "abstract"),
@@ -68,7 +68,7 @@ for _ in range(8):
             return sum(pm[x] for x in p) / len(p) if p else pm[n]
         order[d].sort(key=lambda n: (bc(n), n))
 
-NODE_W, NODE_H, GAP_X, GAP_Y, MARGIN = 152, 46, 72, 66, 30
+NODE_W, NODE_H, GAP_X, GAP_Y, MARGIN = 138, 50, 34, 150, 30
 n_cols = max(len(v) for v in levels.values())
 W = MARGIN * 2 + n_cols * NODE_W + (n_cols - 1) * GAP_X
 H = MARGIN * 2 + (maxd + 1) * NODE_H + maxd * GAP_Y
@@ -78,7 +78,7 @@ for d in range(maxd + 1):
     row_w = len(row) * NODE_W + (len(row) - 1) * GAP_X
     x0 = MARGIN + (W - MARGIN * 2 - row_w) / 2
     for i, n in enumerate(row):
-        x[n] = x0 + i * (NODE_W + GAP_Y) if False else x0 + i * (NODE_W + GAP_X)
+        x[n] = x0 + i * (NODE_W + GAP_X)
         y[n] = MARGIN + d * (NODE_H + GAP_Y)
 
 out = []
@@ -93,27 +93,27 @@ A('<defs>'
   '<path d="M0,0 L8,3.5 L0,7 Z" fill="#c9a24a"/></marker></defs>')
 
 # Legend box (top-right)
-lw, lh, lx, ly = 330, 56, W - MARGIN - 330, MARGIN
+lw, lh, lx, ly = 300, 56, W - MARGIN - 300, MARGIN
 A(f'<rect x="{lx:.0f}" y="{ly:.0f}" width="{lw}" height="{lh}" rx="8" fill="#f6f8fb" stroke="#c8d2e0" stroke-width="1"/>')
-A(f'<line x1="{lx+18:.0f}" y1="{ly+20:.0f}" x2="{lx+54:.0f}" y2="{ly+20:.0f}" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>')
-A(f'<text x="{lx+62:.0f}" y="{ly+24:.0f}" font-size="12" fill="#3a4a63">inheritance (child → parent)</text>')
-A(f'<line x1="{lx+18:.0f}" y1="{ly+38:.0f}" x2="{lx+54:.0f}" y2="{ly+38:.0f}" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ax)"/>')
-A(f'<text x="{lx+62:.0f}" y="{ly+42:.0f}" font-size="12" fill="#3a4a63">other relationships</text>')
+A(f'<line x1="{lx+18:.0f}" y1="{ly+20:.0f}" x2="{lx+52:.0f}" y2="{ly+20:.0f}" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>')
+A(f'<text x="{lx+60:.0f}" y="{ly+24:.0f}" font-size="12" fill="#3a4a63">inheritance (child → parent)</text>')
+A(f'<line x1="{lx+18:.0f}" y1="{ly+38:.0f}" x2="{lx+52:.0f}" y2="{ly+38:.0f}" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ax)"/>')
+A(f'<text x="{lx+60:.0f}" y="{ly+42:.0f}" font-size="12" fill="#3a4a63">other relationships</text>')
 
 def curve(ax, ay, bx, by):
     dy = (by - ay) / 2
-    return (f"M {ax:.1f} {ay:.1f} C {ax:.1f} {ay+dy:.1f}, {bx:.1f} {by-dy:.1f}, {bx:.1f} {by:.1f}")
+    return f"M {ax:.1f} {ay:.1f} C {ax:.1f} {ay+dy:.1f}, {bx:.1f} {by-dy:.1f}, {bx:.1f} {by:.1f}"
 
 A('<g>')
 for n, (p, *_s) in NODES.items():
     for pp in p:
-        ax, ay = x[n] + NODE_W/2, y[n] + NODE_H
-        bx, by = x[pp] + NODE_W/2, y[pp]
+        ax, ay = x[n] + NODE_W / 2, y[n] + NODE_H
+        bx, by = x[pp] + NODE_W / 2, y[pp]
         A(f'<path d="{curve(ax, ay, bx, by)}" fill="none" stroke="#93a6c4" stroke-width="1.6" marker-end="url(#ar)"/>')
 for (a, b, lab) in EXTRA:
-    ax, ay = x[a] + NODE_W/2, y[a] + NODE_H
-    bx, by = x[b] + NODE_W/2, y[b]
-    off = 24
+    ax, ay = x[a] + NODE_W / 2, y[a] + NODE_H
+    bx, by = x[b] + NODE_W / 2, y[b]
+    off = 20
     A(f'<path d="{curve(ax-off, ay, bx-off, by)}" fill="none" stroke="#c9a24a" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ax)"/>')
     A(f'<text x="{ax-off-5:.1f}" y="{(ay+by)/2:.1f}" text-anchor="end" font-size="10" font-style="italic" fill="#8a6d25">{lab}</text>')
 A('</g>')
@@ -130,7 +130,7 @@ for n, (p, fill, edge, fg, sub) in NODES.items():
 A('</g>')
 A('</svg>')
 
-path = sys.argv[1] if len(sys.argv) > 1 else "sushi-classes.svg"
+path = sys.argv[1] if len(sys.argv) > 1 else "dependency-graph.svg"
 with open(path, "w", encoding="utf-8") as f:
     f.write('\n'.join(out))
-print("wrote", path, f"{int(W)}x{int(H)}", "levels:", maxd + 1)
+print("wrote", path, f"{int(W)}x{int(H)}")
